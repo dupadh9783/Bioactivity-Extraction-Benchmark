@@ -26,4 +26,4 @@ Curation/DataSource for kept rows:
          183  PubChem
            1  PDSP Ki
 
-wrote /Users/duhj9/Documents/Bioactivity-Extraction-Benchmark/data/interim/bindingdb_candidates.sqlite
+wrote data/interim/bindingdb_candidates.sqlite   [absolute path redacted to a repo-relative one; otherwise verbatim]
