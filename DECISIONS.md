@@ -286,6 +286,139 @@ rather than trusted.
 
 ---
 
+---
+
+## Revision 2 — dataset-first re-scope (2026-12-30)
+
+### D0.16 — ALK over EGFR, with EGFR demoted to a control
+
+**Chosen.** ALK (Q9UM73, CHEMBL4247) as both labeled set and application corpus.
+EGFR becomes the memorisation control only.
+
+**Rejected.** EGFR as the subject, despite its labeled set being roughly four
+times larger.
+
+**Why.** EGFR is the most heavily published kinase in medicinal chemistry, which
+is exactly what makes it unsuitable as the subject and ideal as the control: any
+accuracy measured on it is confounded with recall of memorised
+structure-activity data. ALK is well enough covered to support a dataset and far
+less exposed.
+
+---
+
+### D0.17 — The labeled record definition is widened to IC50, Ki, Kd and EC50, including censored values
+
+**Chosen.** 68 ALK documents, 1,996 records.
+
+**Rejected.** IC50 with `standard_relation = '='` only (47 documents, 1,367
+records), which revision 1 implied; and "any `standard_type`" (113 documents,
+2,249 records), which would sweep in percent-inhibition and other
+non-comparable readouts.
+
+**Why.** Three reasons. It is better for the dataset, because medicinal
+chemistry papers report Ki alongside IC50 and a censored `>10 µM` is real
+information. It is the only lever that materially improves precision — adding
+ALK fusion constructs (EML4-ALK, NPM-ALK) moves the document count from 47 only
+to 49. And it moves the ALK accuracy interval from ±3.4 pp to ±3.0 pp under mild
+clustering, and ±6.1 to ±5.2 under moderate, which is what brings the brief's
+±5 pp target within reach. Censored and exact values are stored distinctly and
+never averaged.
+
+---
+
+### D0.18 — A 5-point memorisation gap is not detectable; the arm is reported as a bound
+
+**Finding.** Simulating the actual estimator — pooled record accuracy, interval
+by bootstrap over documents, records per document drawn from the empirical
+ChEMBL distribution — shows no EGFR document count reaches 80% power at a 5 pp
+gap. Every available document in both arms (ALK 113, EGFR 153) gives 0.73 power
+under mild clustering and 0.50 under moderate. The constraint is the ALK arm,
+which cannot be grown.
+
+**Chosen.** All 153 EGFR documents, and the arm reported as a bounded check —
+*"no memorisation effect larger than roughly 9–11 points"* — with its interval,
+rather than as a hypothesis test.
+
+**Rejected.** The 50-document figure revision 1 named, which bounds only effects
+of 9–16 pp depending on clustering; and abandoning the arm, which would leave
+the memorisation risk unquantified rather than merely loosely bounded.
+
+**Why 153 rather than 50.** On the low-tier production model the full arm costs
+$0.88 against $0.29, so the 2 points of extra resolution are nearly free. The
+same arm on Sonnet would cost $17.63 and would not be worth it — which is itself
+part of the reason for D0.20.
+
+---
+
+### D0.19 — The percentile bootstrap is replaced by BCa or studentized
+
+**Finding.** The plain percentile bootstrap over documents — the estimator the
+analysis plan named — runs at 7–12% Type I error against a nominal 5% at these
+sample sizes, worst where clustering is strong and documents are few. That is
+precisely this study's regime, and it means naive power figures are partly false
+positives. All reported power is therefore computed for a size-calibrated test.
+
+**Chosen.** A BCa or studentized bootstrap in Phase 6, with its size checked by
+simulation before any interval is published.
+
+**Why it matters.** Without this the headline interval on the dataset would be
+roughly 50% too narrow in coverage terms, which would undercut the one claim the
+whole project exists to make.
+
+---
+
+### D0.20 — Everything that carries a measured claim runs on the production model
+
+**Chosen.** The full labeled set and the full EGFR control run on the low tier,
+on both providers. The expensive tiers appear only as a 25-document quality
+ceiling drawn as a paired subset of the labeled set.
+
+**Rejected.** An earlier version of this plan — mine — which ran the measured
+arms on Sonnet and the application corpus on a cheap model, and came to $38.69
+against a $20 ceiling.
+
+**Why.** That was a design error, not merely an expensive choice. The accuracy
+figure and the memorisation bound have to be measured on whichever model
+actually produces the published dataset; measuring Sonnet's accuracy and then
+shipping a dataset extracted by something cheaper would attach the wrong error
+rate to the deliverable. Running complete arms on the cheap tier is also
+*better*, because the headline cost-per-validated-datapoint figure then comes
+from full arms rather than a 30-document extrapolation.
+
+---
+
+### D0.21 — OpenAI as the second provider, arranged as price tier against provider
+
+**Chosen.** OpenAI, `gpt-6-luna` at the low tier and `gpt-6.2-sol` at the mid
+tier, which **price-match `claude-haiku-5-5` and `claude-sonnet-5-6` exactly**
+($0.10/$0.50 and $2.00/$10.00 per MTok). Credential: `OPENAI_API_KEY`, $5 of
+credit for the Build tier.
+
+**Rejected.** Google Gemini. Its Flash prices double on 2027-01-01
+(`gemini-3.8-flash`, $0.75/$3.75 → $1.50/$7.50), which makes a $20 ceiling hard
+to plan against, and its Batch mode is unavailable on the free tier, so the free
+tier does not help.
+
+**Why the price-matching matters.** It converts the provider comparison from a
+leaderboard into a controlled experiment: at identical price, the question
+becomes which provider yields more validated datapoints per dollar — which is
+the question the revised brief actually asks. All three providers offer batch at
+50% off with a 24-hour window and JSON-schema-enforced structured output, so the
+provider abstraction stays thin.
+
+---
+
+### D0.22 — Document counts in the Phase 0 table were documents with *any* activity
+
+**Correction.** The Phase 0 summary table's document counts included documents
+contributing any activity record for the target; documents carrying extractable
+IC50 records are far fewer — ALK 47 rather than 113, EGFR 153 rather than 267.
+The record counts were always correct. The power analysis uses the corrected
+document counts throughout, and the discrepancy is noted in
+`results/phase0/phase0_table.md`.
+
+---
+
 ## Open judgements reserved for the project's author
 
 Recorded here so they are not decided silently. Each is put with a

@@ -11,6 +11,8 @@ Two notes on the figures, both established by checking rather than assumption:
 - The `ChEMBL (conf>=8)` and `ChEMBL (all)` rows are **identical for every target**. This is not a bug: restricting to human `SINGLE PROTEIN` targets already excludes every low-confidence assay, because assays on those targets carry `confidence_score` 8 or 9 exclusively. Lower-confidence assays attach to `PROTEIN FAMILY` and `SELECTIVITY GROUP` targets, which the restriction removes. Both rows are kept so the redundancy is visible rather than hidden.
 - The ChEMBL totals were cross-checked against the ChEMBL web API, which is an independent code path over the same release. Summing `IC50=` across all strata reproduces the API's count exactly for HPSE (506), CYP2D6 (3,435), CYP2C9 (3,155), ALK (3,803), CA2 (1,225) and ACHE (7,901), and to within 11 records for CYP3A4 (6,744 vs 6,755) and 3 for EGFR (19,716 vs 19,719) — the small gaps are rows with a null `standard_value`, which this query excludes and the API does not.
 
+- **Correction (revision 2).** The document counts in the table below count documents contributing *any* activity record for the target. Documents carrying extractable exact-IC50 records are far fewer: ALK 47 rather than 113, EGFR 153 rather than 267. The `IC50=` record counts are unaffected. The power analysis in `power_egfr_control.md` uses the corrected document counts.
+
 ## Per target and reference standard
 
 | Target | Role | Standard | OA journal | Author MS | Patent | Unreachable | No PMID | **Labeled set** | ±95% CI at p=0.9 |
