@@ -2,7 +2,7 @@
 
 ## Answer
 
-**There is no number of EGFR documents that detects a 5 pp gap at 80% power.** The constraint is the ALK arm, which ChEMBL 37 caps at 47 documents under the planned record definition and 113 under the widest defensible one. Using every available document in both arms (ALK 113, EGFR 153) reaches 0.77 power under the mildest plausible clustering and 0.51 under moderate clustering.
+**There is no number of EGFR documents that detects a 5 pp gap at 80% power.** The constraint is the ALK arm, which ChEMBL 37 caps at 47 documents under the planned record definition and 113 under the widest defensible one. Using every available document in both arms (ALK 113, EGFR 153) reaches 0.73 power under the mildest plausible clustering and 0.50 under moderate clustering.
 
 Simulated under the analysis plan actually proposed: pooled record-level accuracy, interval by bootstrap over documents. 2,500 simulated experiments per cell, seed 20261230. Accuracy is centred on a 90% midpoint (ALK = mid − gap/2, EGFR = mid + gap/2).
 

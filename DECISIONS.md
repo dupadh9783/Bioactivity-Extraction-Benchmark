@@ -419,10 +419,45 @@ document counts throughout, and the discrepancy is noted in
 
 ---
 
-## Open judgements reserved for the project's author
+### D0.23 — The project is closed at the end of Phase 0
 
-Recorded here so they are not decided silently. Each is put with a
-recommendation at the Phase 0 approval point.
+**Chosen.** Stop after Phase 0. Publish the feasibility analysis as the result.
+No API tokens spent; total cost $0 against the $20 ceiling.
+
+**Rejected.** Proceeding to Phase 1 with the memorisation control reported as a
+loose bound (D0.18), which was the plan as of the Phase 0 approval point.
+
+**Why.** The deliverable was a dataset published with a measured error rate. That
+error rate is only meaningful if it transfers to the uncurated documents the
+dataset is drawn from, and it only transfers if memorisation is ruled out. D0.18
+establishes that the available data bounds memorisation only at 9-11 points, and
+an effect that large would itself invalidate the error rate — so the control
+cannot rule out the failure it exists to rule out. The binding constraint is the
+number of ALK documents ChEMBL has curated (D0.17), which no amount of budget
+changes.
+
+Shipping a dataset carrying a precise-looking error rate that could not be
+defended would be worse than shipping no dataset. Phase 0 was scoped to surface
+exactly this before money was spent.
+
+**What would make it viable** is recorded in the README: a target pair with more
+curated documents on both sides (a gene family rather than a single protein), a
+hand-labelled document sample, or a within-document memorisation control that
+needs only one arm rather than two matched ones.
+
+---
+
+## Open judgements — closed unresolved
+
+These were reserved for the project's author and were to be put with
+recommendations at the Phase 0 approval point. The project closed at that point
+(D0.23), so none was decided. They are kept because they are the live questions
+for anyone picking the work up, not because they await an answer here.
+
+J1 (target and memorisation risk) was effectively answered by D0.16 and then
+made moot by D0.18 — the memorisation risk it names is the reason the project
+stopped. J3 (activity-type scope) was answered by D0.17 in the course of trying
+to enlarge the ALK arm. J2, J4 and J5 were never reached.
 
 - **J1 — Target.** EGFR is the only single target clearing the threshold, but it
   is also the most heavily published kinase in medicinal chemistry, which raises
