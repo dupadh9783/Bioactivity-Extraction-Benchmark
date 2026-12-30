@@ -29,7 +29,7 @@ cannot resolve, measured", it says what it means.
 ## Findings that transfer
 
 Most of what follows is specific to ALK, EGFR and ChEMBL 37. These four are not,
-and are the reason the repository is public:
+and are the reason this analysis is worth publishing at all:
 
 1. **Patents, not papers, are where this data lives** — 87–88% of the labeled
    records for the two largest targets — and patent full text is reachable only
