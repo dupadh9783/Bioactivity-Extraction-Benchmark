@@ -1,0 +1,29 @@
+streaming BindingDB_All_202612.tsv (9.0 GB uncompressed)
+  640 columns; 100 chain accession columns (max chain 50)
+  500,000 rows, 9,121 kept (6s)
+  1,000,000 rows, 14,819 kept (13s)
+  1,500,000 rows, 23,441 kept (19s)
+  2,000,000 rows, 36,915 kept (26s)
+  2,500,000 rows, 56,986 kept (32s)
+  3,000,000 rows, 77,077 kept (39s)
+
+scanned 3,247,008 BindingDB rows in 42s
+kept 87,728 candidate-target activity values
+
+how affinity cells parse, across the whole file:
+  ok         3,249,231
+
+relation prefixes seen in affinity cells, whole file:
+  =    2,595,874
+  >    427,263
+  <    226,094
+
+Curation/DataSource for kept rows:
+      62,399  ChEMBL
+      21,162  US Patent
+       3,632  Curated from the literature by BindingDB
+         351  WIPO
+         183  PubChem
+           1  PDSP Ki
+
+wrote /Users/duhj9/Documents/Bioactivity-Extraction-Benchmark/data/interim/bindingdb_candidates.sqlite

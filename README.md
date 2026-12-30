@@ -23,8 +23,7 @@ that *this design, against the data that currently exists, cannot establish how
 accurate extraction is* — because it cannot rule out the one failure mode that
 would make a measured accuracy meaningless.
 
-Read as "LLMs extract bioactivity data badly", this report says something it
-does not support. Read as "here is what the curated-reference approach can and
+Read as "LLMs extract bioactivity data badly", this report says something it does not support. Read as "here is what the curated-reference approach can and
 cannot resolve, measured", it says what it means.
 
 ## Findings that transfer
@@ -131,7 +130,9 @@ manufacture false confidence in a reference standard.
 Separating the independent fraction requires the `Curation/DataSource` column,
 which is easy to miss and is not mentioned in most descriptions of the dataset.
 Anyone using BindingDB as a cross-check on ChEMBL should filter on it first and
-see how much data survives — here, 4%.
+see how much data survives — here, 4%. The full breakdown across all 3,247,008
+rows of the distribution is in
+[`results/phase0/p0_02_extract_bindingdb.log`](results/phase0/p0_02_extract_bindingdb.log).
 
 ### 4. No target reaches the record count the design needed
 
@@ -265,8 +266,8 @@ What would make the study viable, for anyone picking it up:
 
 ```bash
 python -m venv .venv && .venv/bin/pip install -r requirements.txt
-bash data/raw/chembl/fetch.sh          # ~5.8 GB, SHA256-verified, resumable
-bash scripts/p0_00_chembl_unpack_then_analyze.sh
+bash scripts/p0_00_fetch_chembl.sh     # ~5.8 GB, SHA256-verified, resumable
+bash scripts/p0_00_chembl_unpack.sh
 .venv/bin/python scripts/p0_01_build_pmc_index.py
 .venv/bin/python scripts/p0_02_extract_bindingdb.py
 .venv/bin/python scripts/p0_03_chembl_overlap.py
@@ -297,7 +298,6 @@ the local query excludes and the API does not).
 |---|---|
 | `DECISIONS.md` | Every non-trivial choice: what was chosen, what was rejected, why |
 | `docs/sources.md` | Verified upstream facts with dates, including the retired interfaces |
-| `prompts/project_brief.md` | The design as it stood when Phase 0 closed |
-| `results/phase0/` | Measurements, power analysis, budget, run logs |
+| `results/phase0/` | Measurements, power analysis, budget estimate |
 | `scripts/` | Phase 0 analysis, numbered in execution order |
 | `src/bxb/` | Pinned source versions, target definitions, cost model |
