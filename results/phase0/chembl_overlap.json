@@ -34,7 +34,8 @@
             "compounds": 96,
             "activities": 106,
             "ic50_exact": 90,
-            "ic50_any_relation": 90
+            "ic50_any_relation": 90,
+            "documents_ic50_exact": 3
           },
           "unreachable": {
             "documents": 26,
@@ -42,7 +43,8 @@
             "compounds": 434,
             "activities": 655,
             "ic50_exact": 416,
-            "ic50_any_relation": 492
+            "ic50_any_relation": 492,
+            "documents_ic50_exact": 24
           }
         },
         "standard_types": {
@@ -73,7 +75,8 @@
             "compounds": 96,
             "activities": 106,
             "ic50_exact": 90,
-            "ic50_any_relation": 90
+            "ic50_any_relation": 90,
+            "documents_ic50_exact": 3
           },
           "unreachable": {
             "documents": 26,
@@ -81,7 +84,8 @@
             "compounds": 434,
             "activities": 655,
             "ic50_exact": 416,
-            "ic50_any_relation": 492
+            "ic50_any_relation": 492,
+            "documents_ic50_exact": 24
           }
         },
         "standard_types": {
@@ -157,7 +161,8 @@
             "compounds": 788,
             "activities": 1282,
             "ic50_exact": 261,
-            "ic50_any_relation": 462
+            "ic50_any_relation": 462,
+            "documents_ic50_exact": 60
           },
           "no_pmid": {
             "documents": 34,
@@ -165,7 +170,8 @@
             "compounds": 19441,
             "activities": 33082,
             "ic50_exact": 156,
-            "ic50_any_relation": 1079
+            "ic50_any_relation": 1079,
+            "documents_ic50_exact": 15
           },
           "oa_journal": {
             "documents": 161,
@@ -173,7 +179,8 @@
             "compounds": 660,
             "activities": 840,
             "ic50_exact": 179,
-            "ic50_any_relation": 538
+            "ic50_any_relation": 538,
+            "documents_ic50_exact": 55
           },
           "patent": {
             "documents": 64,
@@ -181,7 +188,8 @@
             "compounds": 1263,
             "activities": 2676,
             "ic50_exact": 876,
-            "ic50_any_relation": 1669
+            "ic50_any_relation": 1669,
+            "documents_ic50_exact": 52
           },
           "unreachable": {
             "documents": 3008,
@@ -189,7 +197,8 @@
             "compounds": 14055,
             "activities": 19358,
             "ic50_exact": 5272,
-            "ic50_any_relation": 10139
+            "ic50_any_relation": 10139,
+            "documents_ic50_exact": 1080
           }
         },
         "standard_types": {
@@ -320,7 +329,8 @@
             "compounds": 788,
             "activities": 1282,
             "ic50_exact": 261,
-            "ic50_any_relation": 462
+            "ic50_any_relation": 462,
+            "documents_ic50_exact": 60
           },
           "no_pmid": {
             "documents": 34,
@@ -328,7 +338,8 @@
             "compounds": 19441,
             "activities": 33082,
             "ic50_exact": 156,
-            "ic50_any_relation": 1079
+            "ic50_any_relation": 1079,
+            "documents_ic50_exact": 15
           },
           "oa_journal": {
             "documents": 161,
@@ -336,7 +347,8 @@
             "compounds": 660,
             "activities": 840,
             "ic50_exact": 179,
-            "ic50_any_relation": 538
+            "ic50_any_relation": 538,
+            "documents_ic50_exact": 55
           },
           "patent": {
             "documents": 64,
@@ -344,7 +356,8 @@
             "compounds": 1263,
             "activities": 2676,
             "ic50_exact": 876,
-            "ic50_any_relation": 1669
+            "ic50_any_relation": 1669,
+            "documents_ic50_exact": 52
           },
           "unreachable": {
             "documents": 3008,
@@ -352,7 +365,8 @@
             "compounds": 14055,
             "activities": 19358,
             "ic50_exact": 5272,
-            "ic50_any_relation": 10139
+            "ic50_any_relation": 10139,
+            "documents_ic50_exact": 1080
           }
         },
         "standard_types": {
@@ -514,7 +528,8 @@
             "compounds": 612,
             "activities": 700,
             "ic50_exact": 107,
-            "ic50_any_relation": 291
+            "ic50_any_relation": 291,
+            "documents_ic50_exact": 40
           },
           "no_pmid": {
             "documents": 28,
@@ -522,7 +537,8 @@
             "compounds": 17506,
             "activities": 22644,
             "ic50_exact": 86,
-            "ic50_any_relation": 904
+            "ic50_any_relation": 904,
+            "documents_ic50_exact": 7
           },
           "oa_journal": {
             "documents": 135,
@@ -530,7 +546,8 @@
             "compounds": 442,
             "activities": 494,
             "ic50_exact": 78,
-            "ic50_any_relation": 264
+            "ic50_any_relation": 264,
+            "documents_ic50_exact": 31
           },
           "patent": {
             "documents": 55,
@@ -538,7 +555,8 @@
             "compounds": 675,
             "activities": 2149,
             "ic50_exact": 415,
-            "ic50_any_relation": 956
+            "ic50_any_relation": 956,
+            "documents_ic50_exact": 42
           },
           "unreachable": {
             "documents": 2458,
@@ -546,7 +564,8 @@
             "compounds": 9256,
             "activities": 10663,
             "ic50_exact": 2749,
-            "ic50_any_relation": 6269
+            "ic50_any_relation": 6269,
+            "documents_ic50_exact": 652
           }
         },
         "standard_types": {
@@ -643,7 +662,8 @@
             "compounds": 612,
             "activities": 700,
             "ic50_exact": 107,
-            "ic50_any_relation": 291
+            "ic50_any_relation": 291,
+            "documents_ic50_exact": 40
           },
           "no_pmid": {
             "documents": 28,
@@ -651,7 +671,8 @@
             "compounds": 17506,
             "activities": 22644,
             "ic50_exact": 86,
-            "ic50_any_relation": 904
+            "ic50_any_relation": 904,
+            "documents_ic50_exact": 7
           },
           "oa_journal": {
             "documents": 135,
@@ -659,7 +680,8 @@
             "compounds": 442,
             "activities": 494,
             "ic50_exact": 78,
-            "ic50_any_relation": 264
+            "ic50_any_relation": 264,
+            "documents_ic50_exact": 31
           },
           "patent": {
             "documents": 55,
@@ -667,7 +689,8 @@
             "compounds": 675,
             "activities": 2149,
             "ic50_exact": 415,
-            "ic50_any_relation": 956
+            "ic50_any_relation": 956,
+            "documents_ic50_exact": 42
           },
           "unreachable": {
             "documents": 2458,
@@ -675,7 +698,8 @@
             "compounds": 9256,
             "activities": 10663,
             "ic50_exact": 2749,
-            "ic50_any_relation": 6269
+            "ic50_any_relation": 6269,
+            "documents_ic50_exact": 652
           }
         },
         "standard_types": {
@@ -803,7 +827,8 @@
             "compounds": 596,
             "activities": 668,
             "ic50_exact": 125,
-            "ic50_any_relation": 276
+            "ic50_any_relation": 276,
+            "documents_ic50_exact": 47
           },
           "no_pmid": {
             "documents": 29,
@@ -811,7 +836,8 @@
             "compounds": 17570,
             "activities": 22068,
             "ic50_exact": 66,
-            "ic50_any_relation": 904
+            "ic50_any_relation": 904,
+            "documents_ic50_exact": 8
           },
           "oa_journal": {
             "documents": 131,
@@ -819,7 +845,8 @@
             "compounds": 452,
             "activities": 481,
             "ic50_exact": 131,
-            "ic50_any_relation": 278
+            "ic50_any_relation": 278,
+            "documents_ic50_exact": 49
           },
           "patent": {
             "documents": 56,
@@ -827,7 +854,8 @@
             "compounds": 653,
             "activities": 1302,
             "ic50_exact": 299,
-            "ic50_any_relation": 730
+            "ic50_any_relation": 730,
+            "documents_ic50_exact": 45
           },
           "unreachable": {
             "documents": 2336,
@@ -835,7 +863,8 @@
             "compounds": 8114,
             "activities": 9395,
             "ic50_exact": 2534,
-            "ic50_any_relation": 5332
+            "ic50_any_relation": 5332,
+            "documents_ic50_exact": 789
           }
         },
         "standard_types": {
@@ -925,7 +954,8 @@
             "compounds": 596,
             "activities": 668,
             "ic50_exact": 125,
-            "ic50_any_relation": 276
+            "ic50_any_relation": 276,
+            "documents_ic50_exact": 47
           },
           "no_pmid": {
             "documents": 29,
@@ -933,7 +963,8 @@
             "compounds": 17570,
             "activities": 22068,
             "ic50_exact": 66,
-            "ic50_any_relation": 904
+            "ic50_any_relation": 904,
+            "documents_ic50_exact": 8
           },
           "oa_journal": {
             "documents": 131,
@@ -941,7 +972,8 @@
             "compounds": 452,
             "activities": 481,
             "ic50_exact": 131,
-            "ic50_any_relation": 278
+            "ic50_any_relation": 278,
+            "documents_ic50_exact": 49
           },
           "patent": {
             "documents": 56,
@@ -949,7 +981,8 @@
             "compounds": 653,
             "activities": 1302,
             "ic50_exact": 299,
-            "ic50_any_relation": 730
+            "ic50_any_relation": 730,
+            "documents_ic50_exact": 45
           },
           "unreachable": {
             "documents": 2336,
@@ -957,7 +990,8 @@
             "compounds": 8114,
             "activities": 9395,
             "ic50_exact": 2534,
-            "ic50_any_relation": 5332
+            "ic50_any_relation": 5332,
+            "documents_ic50_exact": 789
           }
         },
         "standard_types": {
@@ -1197,7 +1231,8 @@
             "compounds": 193,
             "activities": 336,
             "ic50_exact": 106,
-            "ic50_any_relation": 112
+            "ic50_any_relation": 112,
+            "documents_ic50_exact": 11
           },
           "no_pmid": {
             "documents": 85,
@@ -1205,7 +1240,8 @@
             "compounds": 1298,
             "activities": 1983,
             "ic50_exact": 38,
-            "ic50_any_relation": 52
+            "ic50_any_relation": 52,
+            "documents_ic50_exact": 7
           },
           "oa_journal": {
             "documents": 22,
@@ -1213,7 +1249,8 @@
             "compounds": 58,
             "activities": 130,
             "ic50_exact": 53,
-            "ic50_any_relation": 62
+            "ic50_any_relation": 62,
+            "documents_ic50_exact": 8
           },
           "patent": {
             "documents": 42,
@@ -1221,7 +1258,8 @@
             "compounds": 1063,
             "activities": 3022,
             "ic50_exact": 1208,
-            "ic50_any_relation": 1437
+            "ic50_any_relation": 1437,
+            "documents_ic50_exact": 28
           },
           "unreachable": {
             "documents": 438,
@@ -1229,7 +1267,8 @@
             "compounds": 2199,
             "activities": 4367,
             "ic50_exact": 2398,
-            "ic50_any_relation": 2746
+            "ic50_any_relation": 2746,
+            "documents_ic50_exact": 174
           }
         },
         "standard_types": {
@@ -1313,7 +1352,8 @@
             "compounds": 193,
             "activities": 336,
             "ic50_exact": 106,
-            "ic50_any_relation": 112
+            "ic50_any_relation": 112,
+            "documents_ic50_exact": 11
           },
           "no_pmid": {
             "documents": 85,
@@ -1321,7 +1361,8 @@
             "compounds": 1298,
             "activities": 1983,
             "ic50_exact": 38,
-            "ic50_any_relation": 52
+            "ic50_any_relation": 52,
+            "documents_ic50_exact": 7
           },
           "oa_journal": {
             "documents": 22,
@@ -1329,7 +1370,8 @@
             "compounds": 58,
             "activities": 130,
             "ic50_exact": 53,
-            "ic50_any_relation": 62
+            "ic50_any_relation": 62,
+            "documents_ic50_exact": 8
           },
           "patent": {
             "documents": 42,
@@ -1337,7 +1379,8 @@
             "compounds": 1063,
             "activities": 3022,
             "ic50_exact": 1208,
-            "ic50_any_relation": 1437
+            "ic50_any_relation": 1437,
+            "documents_ic50_exact": 28
           },
           "unreachable": {
             "documents": 438,
@@ -1345,7 +1388,8 @@
             "compounds": 2199,
             "activities": 4367,
             "ic50_exact": 2398,
-            "ic50_any_relation": 2746
+            "ic50_any_relation": 2746,
+            "documents_ic50_exact": 174
           }
         },
         "standard_types": {
@@ -1558,7 +1602,8 @@
             "compounds": 912,
             "activities": 1820,
             "ic50_exact": 583,
-            "ic50_any_relation": 793
+            "ic50_any_relation": 793,
+            "documents_ic50_exact": 42
           },
           "no_pmid": {
             "documents": 134,
@@ -1566,7 +1611,8 @@
             "compounds": 2490,
             "activities": 8648,
             "ic50_exact": 489,
-            "ic50_any_relation": 1478
+            "ic50_any_relation": 1478,
+            "documents_ic50_exact": 37
           },
           "oa_journal": {
             "documents": 48,
@@ -1574,7 +1620,8 @@
             "compounds": 349,
             "activities": 833,
             "ic50_exact": 268,
-            "ic50_any_relation": 328
+            "ic50_any_relation": 328,
+            "documents_ic50_exact": 21
           },
           "patent": {
             "documents": 109,
@@ -1582,7 +1629,8 @@
             "compounds": 4211,
             "activities": 21909,
             "ic50_exact": 5507,
-            "ic50_any_relation": 8019
+            "ic50_any_relation": 8019,
+            "documents_ic50_exact": 90
           },
           "unreachable": {
             "documents": 1594,
@@ -1590,7 +1638,8 @@
             "compounds": 11820,
             "activities": 25637,
             "ic50_exact": 12869,
-            "ic50_any_relation": 15982
+            "ic50_any_relation": 15982,
+            "documents_ic50_exact": 864
           }
         },
         "standard_types": {
@@ -1705,7 +1754,8 @@
             "compounds": 912,
             "activities": 1820,
             "ic50_exact": 583,
-            "ic50_any_relation": 793
+            "ic50_any_relation": 793,
+            "documents_ic50_exact": 42
           },
           "no_pmid": {
             "documents": 134,
@@ -1713,7 +1763,8 @@
             "compounds": 2490,
             "activities": 8648,
             "ic50_exact": 489,
-            "ic50_any_relation": 1478
+            "ic50_any_relation": 1478,
+            "documents_ic50_exact": 37
           },
           "oa_journal": {
             "documents": 48,
@@ -1721,7 +1772,8 @@
             "compounds": 349,
             "activities": 833,
             "ic50_exact": 268,
-            "ic50_any_relation": 328
+            "ic50_any_relation": 328,
+            "documents_ic50_exact": 21
           },
           "patent": {
             "documents": 109,
@@ -1729,7 +1781,8 @@
             "compounds": 4211,
             "activities": 21909,
             "ic50_exact": 5507,
-            "ic50_any_relation": 8019
+            "ic50_any_relation": 8019,
+            "documents_ic50_exact": 90
           },
           "unreachable": {
             "documents": 1594,
@@ -1737,7 +1790,8 @@
             "compounds": 11820,
             "activities": 25637,
             "ic50_exact": 12869,
-            "ic50_any_relation": 15982
+            "ic50_any_relation": 15982,
+            "documents_ic50_exact": 864
           }
         },
         "standard_types": {
@@ -1897,7 +1951,8 @@
             "compounds": 138,
             "activities": 158,
             "ic50_exact": 29,
-            "ic50_any_relation": 38
+            "ic50_any_relation": 38,
+            "documents_ic50_exact": 6
           },
           "no_pmid": {
             "documents": 13,
@@ -1905,7 +1960,8 @@
             "compounds": 987,
             "activities": 1876,
             "ic50_exact": 11,
-            "ic50_any_relation": 871
+            "ic50_any_relation": 871,
+            "documents_ic50_exact": 1
           },
           "oa_journal": {
             "documents": 22,
@@ -1913,7 +1969,8 @@
             "compounds": 388,
             "activities": 406,
             "ic50_exact": 9,
-            "ic50_any_relation": 21
+            "ic50_any_relation": 21,
+            "documents_ic50_exact": 4
           },
           "patent": {
             "documents": 11,
@@ -1921,7 +1978,8 @@
             "compounds": 160,
             "activities": 764,
             "ic50_exact": 167,
-            "ic50_any_relation": 243
+            "ic50_any_relation": 243,
+            "documents_ic50_exact": 7
           },
           "unreachable": {
             "documents": 761,
@@ -1929,7 +1987,8 @@
             "compounds": 10282,
             "activities": 16487,
             "ic50_exact": 1009,
-            "ic50_any_relation": 1108
+            "ic50_any_relation": 1108,
+            "documents_ic50_exact": 91
           }
         },
         "standard_types": {
@@ -2004,7 +2063,8 @@
             "compounds": 138,
             "activities": 158,
             "ic50_exact": 29,
-            "ic50_any_relation": 38
+            "ic50_any_relation": 38,
+            "documents_ic50_exact": 6
           },
           "no_pmid": {
             "documents": 13,
@@ -2012,7 +2072,8 @@
             "compounds": 987,
             "activities": 1876,
             "ic50_exact": 11,
-            "ic50_any_relation": 871
+            "ic50_any_relation": 871,
+            "documents_ic50_exact": 1
           },
           "oa_journal": {
             "documents": 22,
@@ -2020,7 +2081,8 @@
             "compounds": 388,
             "activities": 406,
             "ic50_exact": 9,
-            "ic50_any_relation": 21
+            "ic50_any_relation": 21,
+            "documents_ic50_exact": 4
           },
           "patent": {
             "documents": 11,
@@ -2028,7 +2090,8 @@
             "compounds": 160,
             "activities": 764,
             "ic50_exact": 167,
-            "ic50_any_relation": 243
+            "ic50_any_relation": 243,
+            "documents_ic50_exact": 7
           },
           "unreachable": {
             "documents": 761,
@@ -2036,7 +2099,8 @@
             "compounds": 10282,
             "activities": 16487,
             "ic50_exact": 1009,
-            "ic50_any_relation": 1108
+            "ic50_any_relation": 1108,
+            "documents_ic50_exact": 91
           }
         },
         "standard_types": {
@@ -2142,7 +2206,8 @@
             "compounds": 478,
             "activities": 730,
             "ic50_exact": 168,
-            "ic50_any_relation": 184
+            "ic50_any_relation": 184,
+            "documents_ic50_exact": 17
           },
           "no_pmid": {
             "documents": 65,
@@ -2150,7 +2215,8 @@
             "compounds": 1321,
             "activities": 2280,
             "ic50_exact": 348,
-            "ic50_any_relation": 1203
+            "ic50_any_relation": 1203,
+            "documents_ic50_exact": 26
           },
           "oa_journal": {
             "documents": 26,
@@ -2158,7 +2224,8 @@
             "compounds": 1173,
             "activities": 1524,
             "ic50_exact": 116,
-            "ic50_any_relation": 170
+            "ic50_any_relation": 170,
+            "documents_ic50_exact": 19
           },
           "patent": {
             "documents": 10,
@@ -2166,7 +2233,8 @@
             "compounds": 119,
             "activities": 218,
             "ic50_exact": 107,
-            "ic50_any_relation": 111
+            "ic50_any_relation": 111,
+            "documents_ic50_exact": 8
           },
           "unreachable": {
             "documents": 753,
@@ -2174,7 +2242,8 @@
             "compounds": 8796,
             "activities": 15380,
             "ic50_exact": 7162,
-            "ic50_any_relation": 8411
+            "ic50_any_relation": 8411,
+            "documents_ic50_exact": 598
           }
         },
         "standard_types": {
@@ -2309,7 +2378,8 @@
             "compounds": 478,
             "activities": 730,
             "ic50_exact": 168,
-            "ic50_any_relation": 184
+            "ic50_any_relation": 184,
+            "documents_ic50_exact": 17
           },
           "no_pmid": {
             "documents": 65,
@@ -2317,7 +2387,8 @@
             "compounds": 1321,
             "activities": 2280,
             "ic50_exact": 348,
-            "ic50_any_relation": 1203
+            "ic50_any_relation": 1203,
+            "documents_ic50_exact": 26
           },
           "oa_journal": {
             "documents": 26,
@@ -2325,7 +2396,8 @@
             "compounds": 1173,
             "activities": 1524,
             "ic50_exact": 116,
-            "ic50_any_relation": 170
+            "ic50_any_relation": 170,
+            "documents_ic50_exact": 19
           },
           "patent": {
             "documents": 10,
@@ -2333,7 +2405,8 @@
             "compounds": 119,
             "activities": 218,
             "ic50_exact": 107,
-            "ic50_any_relation": 111
+            "ic50_any_relation": 111,
+            "documents_ic50_exact": 8
           },
           "unreachable": {
             "documents": 753,
@@ -2341,7 +2414,8 @@
             "compounds": 8796,
             "activities": 15380,
             "ic50_exact": 7162,
-            "ic50_any_relation": 8411
+            "ic50_any_relation": 8411,
+            "documents_ic50_exact": 598
           }
         },
         "standard_types": {

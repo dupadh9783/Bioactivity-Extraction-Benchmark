@@ -48,7 +48,9 @@ range of it. Estimating rho is a named Phase 4 deliverable.
 from __future__ import annotations
 
 import json
+import os
 import sys
+from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 
 import numpy as np
@@ -65,7 +67,6 @@ ALPHA = 0.05
 TARGET_POWER = 0.80
 
 N_SIM = 2500
-N_BOOT = 400
 
 ICCS = (0.05, 0.10, 0.20, 0.30)
 GAP_LADDER = (0.05, 0.07, 0.09, 0.11, 0.13, 0.16)
@@ -73,22 +74,19 @@ GAP_LADDER = (0.05, 0.07, 0.09, 0.11, 0.13, 0.16)
 STRATA = ("oa_journal", "author_ms", "patent")
 
 # (n_alk_docs, n_egfr_docs, label). ALK arm sizes correspond to how a labeled
-# record is defined - see results/phase0/alk_record_definition.md.
+# record is defined - see results/phase0/records_per_document.json.
 CONFIGS = (
     (47, 50, "ALK 47 / EGFR 50 — IC50 '=' only, as planned"),
-    (68, 50, "ALK 68 / EGFR 50 — IC50+Ki+Kd+EC50, any relation"),
-    (68, 153, "ALK 68 / EGFR 153 — widened ALK, all EGFR"),
+    (68, 50, "ALK 68 / EGFR 50 — IC50+Ki+Kd+EC50, any relation, incl. fusion targets"),
+    (68, 153, "ALK 68 / EGFR 153 — widened ALK incl. fusion targets, all EGFR"),
     (113, 153, "ALK 113 / EGFR 153 — every available document"),
 )
 
-TYPE_I_TABLE = """| ICC | 25 docs | 50 docs | 75 docs | 100 docs | 153 docs |
-|---|---:|---:|---:|---:|---:|
-| 0.00 | 0.071 | 0.058 | 0.069 | 0.072 | 0.067 |
-| 0.05 | 0.077 | 0.075 | 0.087 | 0.066 | 0.073 |
-| 0.10 | 0.104 | 0.071 | 0.082 | 0.078 | 0.070 |
-| 0.20 | 0.107 | 0.073 | 0.102 | 0.085 | 0.090 |
-| 0.30 | 0.103 | 0.088 | 0.074 | 0.080 | 0.096 |
-| 0.50 | 0.116 | 0.090 | 0.106 | 0.107 | 0.102 |"""
+# Type I error of the planned test, specified in DECISIONS.md D0.24: the same
+# configurations and ICCs as the power tables, plus ICC 0 as a reference.
+TYPE_I_ICCS = (0.0, *ICCS)
+TYPE_I_N_SIM = 10_000
+TYPE_I_N_BOOT = 1_000
 
 
 def clamp(v: float) -> float:
@@ -128,12 +126,40 @@ def size_calibrated_power(rng, alk_pool, egfr_pool, n_alk, n_egfr, gap, icc,
     distribution, so 5% means 5%. This is an upper bound on any real procedure,
     which must estimate that null rather than be handed it. The naive percentile
     bootstrap over documents - the estimator the analysis plan names - instead
-    runs at 7-12% size here, so its apparent power is partly false positives.
+    over-rejects here (see type_i_error), so its apparent power is partly false positives.
     """
     null = _diff_draws(rng, alk_pool, egfr_pool, n_alk, n_egfr, 0.0, icc, n_sim)
     lo, hi = np.quantile(null, [ALPHA / 2, 1 - ALPHA / 2])
     alt = _diff_draws(rng, alk_pool, egfr_pool, n_alk, n_egfr, gap, icc, n_sim)
     return float(np.mean((alt < lo) | (alt > hi)))
+
+
+def bootstrap_accuracy(rng, x, n, n_boot):
+    """Pooled record accuracy over n_boot resamples of whole documents."""
+    idx = rng.integers(0, len(n), size=(n_boot, len(n)), dtype=np.uint16)
+    return x[idx].sum(axis=1) / np.maximum(n[idx].sum(axis=1), 1)
+
+
+def type_i_error(alk_pool, egfr_pool, n_alk, n_egfr, icc,
+                 n_sim=TYPE_I_N_SIM, n_boot=TYPE_I_N_BOOT):
+    """How often the planned test rejects when the true gap is zero.
+
+    Documents are resampled within each arm, and the test rejects when the 95%
+    percentile interval for the EGFR-minus-ALK gap excludes zero. Each cell has
+    its own generator, so results do not depend on the order cells run in and
+    cannot disturb the power figures.
+    """
+    rng = np.random.default_rng(
+        [RNG_SEED, n_alk, n_egfr, int(round(icc * 100))])
+    rejected = 0
+    for _ in range(n_sim):
+        x1, n1 = simulate_arm(rng, alk_pool, n_alk, MIDPOINT, icc)
+        x2, n2 = simulate_arm(rng, egfr_pool, n_egfr, MIDPOINT, icc)
+        diff = (bootstrap_accuracy(rng, x2, n2, n_boot)
+                - bootstrap_accuracy(rng, x1, n1, n_boot))
+        lo, hi = np.quantile(diff, [ALPHA / 2, 1 - ALPHA / 2])
+        rejected += bool(lo > 0 or hi < 0)
+    return rejected / n_sim
 
 
 def ci_halfwidth(rng, pool, n_docs, mean, icc, n_sim=800, n_boot=400):
@@ -174,8 +200,10 @@ def main() -> None:
       "power.** The constraint is the ALK arm, which ChEMBL 37 caps at 47 "
       "documents under the planned record definition and 113 under the widest "
       "defensible one. Using every available document in both arms "
-      "(ALK 113, EGFR 153) reaches 0.77 power under the mildest plausible "
-      "clustering and 0.51 under moderate clustering.")
+      "(ALK 113, EGFR 153) reaches {best_mild:.2f} power under the mildest "
+      "plausible clustering and {best_moderate:.2f} under moderate "
+      "clustering.")
+    answer_line = len(out) - 1  # filled in once the power table is computed
     w("")
     w(f"Simulated under the analysis plan actually proposed: pooled "
       f"record-level accuracy, interval by bootstrap over documents. "
@@ -196,13 +224,37 @@ def main() -> None:
       "size at these sample sizes. Simulated Type I error with a true gap of "
       "zero:")
     w("")
-    w(TYPE_I_TABLE)
+    w("| Configuration | "
+      + " | ".join(f"ICC {i:.2f}" for i in TYPE_I_ICCS) + " |")
+    w("|---|" + "---:|" * len(TYPE_I_ICCS))
+    cells_i = [(a, e, i) for a, e, _ in CONFIGS for i in TYPE_I_ICCS]
+    with ProcessPoolExecutor(max_workers=max(1, (os.cpu_count() or 2) // 2)) \
+            as pool:
+        futures = [pool.submit(type_i_error, alk_pool, egfr_pool, *c)
+                   for c in cells_i]
+        type_i_res = {c: f.result() for c, f in zip(cells_i, futures)}
+    for n_alk, n_egfr, label in CONFIGS:
+        cells = [f"{type_i_res[(n_alk, n_egfr, i)]:.3f}" for i in TYPE_I_ICCS]
+        w(f"| {label} | " + " | ".join(cells) + " |")
+        print(f"  type I {label}: " + "  ".join(cells), flush=True)
     w("")
-    w("Against a nominal 0.05 this runs at 0.07–0.12, worst where clustering "
-      "is strong and documents few — exactly this study's regime. So every "
-      "power figure below uses a **size-calibrated** test, and the real "
-      "analysis needs a BCa or studentized bootstrap rather than the plain "
-      "percentile interval. That correction is now a Phase 5 requirement.")
+    clustered = {c: v for c, v in type_i_res.items() if c[2] > 0}
+    unclustered = [v for c, v in type_i_res.items() if c[2] == 0]
+    worst = max(clustered, key=clustered.get)
+    w(f"Each cell is {TYPE_I_N_SIM:,} simulated experiments with "
+      f"{TYPE_I_N_BOOT:,} bootstrap resamples, both arms at "
+      f"{MIDPOINT:.0%} true accuracy. The test resamples documents within each "
+      f"arm and rejects when the 95% percentile interval for the gap excludes "
+      f"zero. The design is specified in DECISIONS.md, D0.24.")
+    w("")
+    w(f"Against a nominal {ALPHA:.2f}, the test rejects at "
+      f"{min(clustered.values()):.3f}–{max(clustered.values()):.3f} across the "
+      f"clustered cells, highest at ALK {worst[0]} / EGFR {worst[1]} with ICC "
+      f"{worst[2]:.2f}. Without clustering it rejects at "
+      f"{min(unclustered):.3f}–{max(unclustered):.3f}. The power figures below "
+      f"therefore use a **size-calibrated** test, which simulates its own null "
+      f"and does not read this table. A real analysis would need a BCa or "
+      f"studentized bootstrap, with its size checked the same way.")
     w("")
 
     w(f"## Power to detect a {GAP:.0%} gap")
@@ -222,6 +274,11 @@ def main() -> None:
             f"{i:.2f}→{power_res[(n_alk, n_egfr, i)]:.2f}" for i in ICCS),
             flush=True)
     w("")
+
+    n_alk, n_egfr, _ = CONFIGS[-1]
+    out[answer_line] = out[answer_line].format(
+        best_mild=power_res[(n_alk, n_egfr, 0.05)],
+        best_moderate=power_res[(n_alk, n_egfr, 0.10)])
 
     w("## Smallest gap the arm can actually detect at 80% power")
     w("")
@@ -277,7 +334,9 @@ def main() -> None:
         {"power": {f"alk{a}_egfr{e}_icc{i}": v
                    for (a, e, i), v in power_res.items()},
          "mde": {f"alk{a}_egfr{e}_icc{i}": v
-                 for (a, e, i), v in mde_res.items()}},
+                 for (a, e, i), v in mde_res.items()},
+         "type_i_error": {f"alk{a}_egfr{e}_icc{i}": v
+                          for (a, e, i), v in type_i_res.items()}},
         open(config.RESULTS / "phase0" / "power_egfr_control.json", "w"),
         indent=2,
     )

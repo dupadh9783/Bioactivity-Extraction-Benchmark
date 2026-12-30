@@ -96,7 +96,11 @@ def per_target(con: sqlite3.Connection, tids: list[int],
                                     AND act.standard_value IS NOT NULL
                                    THEN act.activity_id END),
                COUNT(DISTINCT CASE WHEN act.standard_type = 'IC50'
-                                   THEN act.activity_id END)
+                                   THEN act.activity_id END),
+               COUNT(DISTINCT CASE WHEN act.standard_type = 'IC50'
+                                    AND act.standard_relation = '='
+                                    AND act.standard_value IS NOT NULL
+                                   THEN d.doc_id END)
         {base}
         GROUP BY stratum
         """,
@@ -107,6 +111,7 @@ def per_target(con: sqlite3.Connection, tids: list[int],
             "documents": r[1], "documents_with_pmid": r[2],
             "compounds": r[3], "activities": r[4],
             "ic50_exact": r[5], "ic50_any_relation": r[6],
+            "documents_ic50_exact": r[7],
         }
 
     st_rows = con.execute(

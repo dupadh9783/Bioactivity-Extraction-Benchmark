@@ -12,24 +12,24 @@ EGFR documents are drawn stratum-matched to ALK's mix (17% OA / 23% manuscript /
 
 The percentile bootstrap over documents does not hold its nominal 5% size at these sample sizes. Simulated Type I error with a true gap of zero:
 
-| ICC | 25 docs | 50 docs | 75 docs | 100 docs | 153 docs |
+| Configuration | ICC 0.00 | ICC 0.05 | ICC 0.10 | ICC 0.20 | ICC 0.30 |
 |---|---:|---:|---:|---:|---:|
-| 0.00 | 0.071 | 0.058 | 0.069 | 0.072 | 0.067 |
-| 0.05 | 0.077 | 0.075 | 0.087 | 0.066 | 0.073 |
-| 0.10 | 0.104 | 0.071 | 0.082 | 0.078 | 0.070 |
-| 0.20 | 0.107 | 0.073 | 0.102 | 0.085 | 0.090 |
-| 0.30 | 0.103 | 0.088 | 0.074 | 0.080 | 0.096 |
-| 0.50 | 0.116 | 0.090 | 0.106 | 0.107 | 0.102 |
+| ALK 47 / EGFR 50 — IC50 '=' only, as planned | 0.060 | 0.073 | 0.076 | 0.081 | 0.083 |
+| ALK 68 / EGFR 50 — IC50+Ki+Kd+EC50, any relation, incl. fusion targets | 0.063 | 0.069 | 0.073 | 0.082 | 0.087 |
+| ALK 68 / EGFR 153 — widened ALK incl. fusion targets, all EGFR | 0.061 | 0.073 | 0.076 | 0.074 | 0.084 |
+| ALK 113 / EGFR 153 — every available document | 0.058 | 0.062 | 0.068 | 0.069 | 0.071 |
 
-Against a nominal 0.05 this runs at 0.07–0.12, worst where clustering is strong and documents few — exactly this study's regime. So every power figure below uses a **size-calibrated** test, and the real analysis needs a BCa or studentized bootstrap rather than the plain percentile interval. That correction is now a Phase 5 requirement.
+Each cell is 10,000 simulated experiments with 1,000 bootstrap resamples, both arms at 90% true accuracy. The test resamples documents within each arm and rejects when the 95% percentile interval for the gap excludes zero. The design is specified in DECISIONS.md, D0.24.
+
+Against a nominal 0.05, the test rejects at 0.062–0.087 across the clustered cells, highest at ALK 68 / EGFR 50 with ICC 0.30. Without clustering it rejects at 0.058–0.063. The power figures below therefore use a **size-calibrated** test, which simulates its own null and does not read this table. A real analysis would need a BCa or studentized bootstrap, with its size checked the same way.
 
 ## Power to detect a 5% gap
 
 | Configuration | ICC 0.05 | ICC 0.10 | ICC 0.20 | ICC 0.30 |
 |---|---:|---:|---:|---:|
 | ALK 47 / EGFR 50 — IC50 '=' only, as planned | 0.37 | 0.23 | 0.16 | 0.11 |
-| ALK 68 / EGFR 50 — IC50+Ki+Kd+EC50, any relation | 0.48 | 0.29 | 0.16 | 0.11 |
-| ALK 68 / EGFR 153 — widened ALK, all EGFR | 0.60 | 0.36 | 0.21 | 0.14 |
+| ALK 68 / EGFR 50 — IC50+Ki+Kd+EC50, any relation, incl. fusion targets | 0.48 | 0.29 | 0.16 | 0.11 |
+| ALK 68 / EGFR 153 — widened ALK incl. fusion targets, all EGFR | 0.60 | 0.36 | 0.21 | 0.14 |
 | ALK 113 / EGFR 153 — every available document | 0.73 | 0.50 | 0.32 | 0.20 |
 
 ## Smallest gap the arm can actually detect at 80% power
@@ -37,8 +37,8 @@ Against a nominal 0.05 this runs at 0.07–0.12, worst where clustering is stron
 | Configuration | ICC 0.05 | ICC 0.10 | ICC 0.20 | ICC 0.30 |
 |---|---:|---:|---:|---:|
 | ALK 47 / EGFR 50 — IC50 '=' only, as planned | 9 pp | 13 pp | 16 pp | >16 pp |
-| ALK 68 / EGFR 50 — IC50+Ki+Kd+EC50, any relation | 9 pp | 11 pp | 16 pp | >16 pp |
-| ALK 68 / EGFR 153 — widened ALK, all EGFR | 7 pp | 9 pp | 13 pp | 16 pp |
+| ALK 68 / EGFR 50 — IC50+Ki+Kd+EC50, any relation, incl. fusion targets | 9 pp | 11 pp | 16 pp | >16 pp |
+| ALK 68 / EGFR 153 — widened ALK incl. fusion targets, all EGFR | 7 pp | 9 pp | 13 pp | 16 pp |
 | ALK 113 / EGFR 153 — every available document | 7 pp | 9 pp | 11 pp | 13 pp |
 
 Read this as the claim the arm can support. At the recommended configuration the honest statement is *"no memorisation effect larger than about 9–11 points"*, not *"no 5-point effect"*.

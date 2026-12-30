@@ -45,7 +45,8 @@ def doc_tokens(n_journal: int, n_patent: int, n_records: int,
 # Measured corpus components. Journal = OA + author manuscript.
 # ---------------------------------------------------------------------------
 COMPONENTS = {
-    # ALK labeled set, widened to IC50+Ki+Kd+EC50 any relation (68 docs).
+    # ALK labeled set, widened to IC50+Ki+Kd+EC50 any relation,
+    # plus ALK fusion targets (68 docs).
     "alk_labeled": doc_tokens(n_journal=31, n_patent=37, n_records=1_996),
     # ALK labeled set as originally planned, IC50 '=' only (47 docs).
     "alk_labeled_narrow": doc_tokens(n_journal=19, n_patent=28, n_records=1_367),

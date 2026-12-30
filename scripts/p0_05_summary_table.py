@@ -98,6 +98,21 @@ def main() -> None:
       "`standard_value`, which this query excludes and the API does not.")
     w("")
 
+    def docs(key: str, field: str) -> int:
+        rows = chembl_rows(ch, key, "conf_ge_8")
+        return sum(rows.get(s, {}).get(field, 0) for s in REACHABLE)
+
+    w("- **Correction (revision 2).** The document counts in the table below "
+      "count documents contributing *any* activity record for the target. "
+      "Documents carrying extractable exact-IC50 records are far fewer: "
+      f"ALK {docs('alk', 'documents_ic50_exact')} rather than "
+      f"{docs('alk', 'documents')}, "
+      f"EGFR {docs('egfr', 'documents_ic50_exact')} rather than "
+      f"{docs('egfr', 'documents')}. The `IC50=` record counts are "
+      "unaffected. The power analysis in `power_egfr_control.md` uses the "
+      "corrected document counts.")
+    w("")
+
     # ---- main table -------------------------------------------------------
     w("## Per target and reference standard")
     w("")

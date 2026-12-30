@@ -6,7 +6,7 @@ For the design I had in mind, the answer is no. I stopped after Phase 0, before 
 
 This is a negative result about measurability, not about LLMs. I ran no extraction and measured no accuracy, so nothing here says LLMs are bad at this task.
 
-The scripts in `scripts/` run the analysis from pinned data sources, with [one gap in the power step](#reproducing-the-analysis). [DECISIONS.md](DECISIONS.md) records design choices and rejected alternatives. [docs/sources.md](docs/sources.md) lists upstream facts with the dates I checked them. Measurements are in `results/phase0/`.
+The scripts in `scripts/` reproduce the analysis from pinned data sources. [DECISIONS.md](DECISIONS.md) records design choices and rejected alternatives. [docs/sources.md](docs/sources.md) lists upstream facts with the dates I checked them. Measurements are in `results/phase0/`.
 
 ## Why I looked at this
 
@@ -67,7 +67,7 @@ The usual ChEMBL summary counts documents with any activity record. Far fewer co
 
 This matters because values from the same paper are not independent, so accuracy has to be bootstrapped over documents. If you size a study from record counts, you will overestimate its precision.
 
-Including Ki, Kd, EC50 and censored values raises ALK to 68 documents and 1,996 records. That is the ceiling. Adding ALK fusion constructs (EML4-ALK, NPM-ALK) to the original definition only moves it from 47 documents to 49.
+Including Ki, Kd, EC50 and censored values raises ALK to 66 documents and 1,749 records. Adding ALK fusion targets as well gives 68 documents and 1,996 records, with all of the increase from EML4-ALK. That is the ceiling for comparable potency values. Adding those targets to the original definition only moves it from 47 documents to 49.
 
 ### The memorisation control doesn't have enough power
 
@@ -91,7 +91,7 @@ Smallest gap detectable at 80% power:
 | ALK 68 / EGFR 153 | 7 pp | 9 pp | 13 pp | 16 pp |
 | ALK 113 / EGFR 153 (everything) | 7 pp | 9 pp | 11 pp | 13 pp |
 
-ICC is the intraclass correlation of extraction accuracy within a document: how much errors cluster by paper. It is unknown until you run the extraction. The 113-document row is a best case that counts every ALK document with any activity record.
+ICC is the intraclass correlation of extraction accuracy within a document: how much errors cluster by paper. It is unknown until you run the extraction. The 68-document row uses the widened definition with fusion targets. The 113-document row is a best case that counts every ALK document with any activity record.
 
 At best, the control could support "no memorisation effect larger than about 9–11 points". An effect of 9 points would already invalidate the dataset's error rate.
 
@@ -99,9 +99,13 @@ These figures come from simulating the planned analysis, with 2,500 experiments 
 
 ### The planned bootstrap rejects too often
 
-With a true gap of zero, the percentile bootstrap over documents rejects 7–12% of the time instead of the nominal 5%. It is worst with strong clustering and few documents, which is the situation here. Other studies that cluster by document at similar sample sizes should check for this.
+With a true gap of zero, the percentile bootstrap over documents rejects 6–9% of the time instead of the nominal 5%. Stronger clustering makes it worse. Even with no clustering it rejects about 6% of the time.
 
-The power figures above use a size-calibrated test to correct for it. A real analysis should use a BCa or studentized bootstrap.
+I simulated the planned test: resample whole documents within each arm, then reject when the 95% percentile interval for the EGFR-minus-ALK gap excludes zero. Both arms have 90% true accuracy. The sample sizes and ICCs match the power simulation, plus ICC 0 as a reference. Each cell is 10,000 simulated experiments with 1,000 bootstrap resamples. The full table is in [`results/phase0/power_egfr_control.md`](results/phase0/power_egfr_control.md), and [DECISIONS.md](DECISIONS.md) (D0.24) explains the design.
+
+Other studies that cluster by document at similar sample sizes should check for this.
+
+The power figures above use a size-calibrated test to correct for it. That test simulates its own null, so it doesn't depend on these results. A real analysis should use a BCa or studentized bootstrap.
 
 ## Why I stopped
 
@@ -118,7 +122,7 @@ If you want to pick this up, three changes could make it viable:
 ## Reproducing the analysis
 
 ```bash
-python -m venv .venv && .venv/bin/pip install -r requirements.txt
+python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 bash scripts/p0_00_fetch_chembl.sh     # ~5.8 GB, SHA256-verified, resumable
 bash scripts/p0_00_chembl_unpack.sh
 bash scripts/p0_00_fetch_sources.sh    # BindingDB + PMC index inputs
@@ -127,12 +131,13 @@ bash scripts/p0_00_fetch_sources.sh    # BindingDB + PMC index inputs
 .venv/bin/python scripts/p0_03_chembl_overlap.py
 .venv/bin/python scripts/p0_04_bindingdb_overlap.py
 .venv/bin/python scripts/p0_05_summary_table.py
+.venv/bin/python scripts/p0_06_records_per_document.py
 .venv/bin/python scripts/p0_07_family_option.py
 .venv/bin/python scripts/p0_08_power_egfr_control.py
 .venv/bin/python scripts/p0_09_budget_revised.py
 ```
 
-**`p0_08_power_egfr_control.py` won't run from a clean checkout.** It reads `recs_per_doc_ALK.json` and `recs_per_doc_EGFR.json` from the interim data directory, and no script in this repo creates them. The Type I error table behind the 7–12% figure is also hardcoded in that script, not recomputed.
+I haven't verified `p0_00_fetch_chembl.sh` as a single uninterrupted download. In the clean-checkout test, most of the archive was fetched separately over parallel connections, and the script then confirmed its SHA256.
 
 No step calls a model API. `data/` is gitignored and can be rebuilt from the sources pinned in `src/bxb/config.py`:
 

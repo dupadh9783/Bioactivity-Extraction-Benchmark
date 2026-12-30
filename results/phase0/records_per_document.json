@@ -1,0 +1,150 @@
+{
+  "ALK": {
+    "exact_ic50": {
+      "documents": 47,
+      "records": 1367,
+      "documents_by_stratum": {
+        "oa_journal": 8,
+        "author_ms": 11,
+        "patent": 28
+      },
+      "records_by_stratum": {
+        "oa_journal": 53,
+        "author_ms": 106,
+        "patent": 1208
+      },
+      "median_records_per_document": 10,
+      "max_records_per_document": 266
+    },
+    "ic50_ki_kd_ec50_any_relation": {
+      "documents": 66,
+      "records": 1749,
+      "documents_by_stratum": {
+        "oa_journal": 12,
+        "author_ms": 18,
+        "patent": 36
+      },
+      "records_by_stratum": {
+        "oa_journal": 62,
+        "author_ms": 169,
+        "patent": 1518
+      },
+      "median_records_per_document": 7.5,
+      "max_records_per_document": 266
+    },
+    "any_activity": {
+      "documents": 113,
+      "records": 3488,
+      "documents_by_stratum": {
+        "oa_journal": 22,
+        "author_ms": 49,
+        "patent": 42
+      },
+      "records_by_stratum": {
+        "oa_journal": 130,
+        "author_ms": 336,
+        "patent": 3022
+      },
+      "median_records_per_document": 3,
+      "max_records_per_document": 372
+    },
+    "exact_ic50_with_fusions": {
+      "documents": 49,
+      "records": 1595,
+      "documents_by_stratum": {
+        "oa_journal": 8,
+        "author_ms": 12,
+        "patent": 29
+      },
+      "records_by_stratum": {
+        "oa_journal": 53,
+        "author_ms": 250,
+        "patent": 1292
+      },
+      "median_records_per_document": 10,
+      "max_records_per_document": 266
+    },
+    "ic50_ki_kd_ec50_any_relation_with_fusions": {
+      "documents": 68,
+      "records": 1996,
+      "documents_by_stratum": {
+        "oa_journal": 12,
+        "author_ms": 19,
+        "patent": 37
+      },
+      "records_by_stratum": {
+        "oa_journal": 62,
+        "author_ms": 330,
+        "patent": 1604
+      },
+      "median_records_per_document": 9.5,
+      "max_records_per_document": 266
+    },
+    "any_type_with_value_with_fusions": {
+      "documents": 113,
+      "records": 2249,
+      "documents_by_stratum": {
+        "oa_journal": 21,
+        "author_ms": 50,
+        "patent": 42
+      },
+      "records_by_stratum": {
+        "oa_journal": 139,
+        "author_ms": 472,
+        "patent": 1638
+      },
+      "median_records_per_document": 3,
+      "max_records_per_document": 266
+    }
+  },
+  "EGFR": {
+    "exact_ic50": {
+      "documents": 153,
+      "records": 6358,
+      "documents_by_stratum": {
+        "oa_journal": 21,
+        "author_ms": 42,
+        "patent": 90
+      },
+      "records_by_stratum": {
+        "oa_journal": 268,
+        "author_ms": 583,
+        "patent": 5507
+      },
+      "median_records_per_document": 11,
+      "max_records_per_document": 975
+    },
+    "ic50_ki_kd_ec50_any_relation": {
+      "documents": 189,
+      "records": 9723,
+      "documents_by_stratum": {
+        "oa_journal": 30,
+        "author_ms": 57,
+        "patent": 102
+      },
+      "records_by_stratum": {
+        "oa_journal": 366,
+        "author_ms": 1140,
+        "patent": 8217
+      },
+      "median_records_per_document": 12,
+      "max_records_per_document": 981
+    },
+    "any_activity": {
+      "documents": 267,
+      "records": 24562,
+      "documents_by_stratum": {
+        "oa_journal": 48,
+        "author_ms": 110,
+        "patent": 109
+      },
+      "records_by_stratum": {
+        "oa_journal": 833,
+        "author_ms": 1820,
+        "patent": 21909
+      },
+      "median_records_per_document": 12,
+      "max_records_per_document": 2943
+    }
+  }
+}

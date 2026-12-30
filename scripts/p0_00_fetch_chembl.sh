@@ -4,7 +4,7 @@
 # The download is ~5.8 GB and the EBI FTP endpoint drops connections regularly,
 # so this retries with byte-range resume rather than restarting. It verifies the
 # SHA256 pinned in src/bxb/config.py (CHEMBL_SQLITE_SHA256) and reports whether
-# it matched; it does not unpack. Run scripts/p0_00_chembl_unpack_then_analyze.sh
+# it matched; it does not unpack. Run scripts/p0_00_chembl_unpack.sh
 # for that.
 #
 # Safe to re-run: an already-complete file is left alone by curl -C -.

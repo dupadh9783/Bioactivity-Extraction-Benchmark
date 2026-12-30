@@ -34,5 +34,27 @@
     "alk113_egfr153_icc0.1": 0.09,
     "alk113_egfr153_icc0.2": 0.11,
     "alk113_egfr153_icc0.3": 0.13
+  },
+  "type_i_error": {
+    "alk47_egfr50_icc0.0": 0.0597,
+    "alk47_egfr50_icc0.05": 0.073,
+    "alk47_egfr50_icc0.1": 0.0759,
+    "alk47_egfr50_icc0.2": 0.081,
+    "alk47_egfr50_icc0.3": 0.0834,
+    "alk68_egfr50_icc0.0": 0.0634,
+    "alk68_egfr50_icc0.05": 0.0685,
+    "alk68_egfr50_icc0.1": 0.0732,
+    "alk68_egfr50_icc0.2": 0.0823,
+    "alk68_egfr50_icc0.3": 0.0875,
+    "alk68_egfr153_icc0.0": 0.0608,
+    "alk68_egfr153_icc0.05": 0.0731,
+    "alk68_egfr153_icc0.1": 0.076,
+    "alk68_egfr153_icc0.2": 0.0742,
+    "alk68_egfr153_icc0.3": 0.0837,
+    "alk113_egfr153_icc0.0": 0.0584,
+    "alk113_egfr153_icc0.05": 0.0625,
+    "alk113_egfr153_icc0.1": 0.068,
+    "alk113_egfr153_icc0.2": 0.0693,
+    "alk113_egfr153_icc0.3": 0.071
   }
 }
