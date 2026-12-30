@@ -1,0 +1,194 @@
+{
+  "Tyrosine protein kinase EGFR family": {
+    "strata": {
+      "author_ms": {
+        "documents": 122,
+        "targets": 4,
+        "compounds": 938,
+        "ic50_exact": 604
+      },
+      "no_pmid": {
+        "documents": 138,
+        "targets": 4,
+        "compounds": 2638,
+        "ic50_exact": 604
+      },
+      "oa_journal": {
+        "documents": 56,
+        "targets": 4,
+        "compounds": 362,
+        "ic50_exact": 289
+      },
+      "patent": {
+        "documents": 116,
+        "targets": 4,
+        "compounds": 4441,
+        "ic50_exact": 6447
+      },
+      "unreachable": {
+        "documents": 1700,
+        "targets": 4,
+        "compounds": 12482,
+        "ic50_exact": 15530
+      }
+    },
+    "labeled_set": 7340,
+    "retrievable_documents": 294
+  },
+  "Tyrosine protein kinase Alk family": {
+    "strata": {
+      "author_ms": {
+        "documents": 26,
+        "targets": 1,
+        "compounds": 41,
+        "ic50_exact": 3
+      },
+      "no_pmid": {
+        "documents": 77,
+        "targets": 1,
+        "compounds": 852,
+        "ic50_exact": 6
+      },
+      "oa_journal": {
+        "documents": 14,
+        "targets": 1,
+        "compounds": 25,
+        "ic50_exact": 4
+      },
+      "patent": {
+        "documents": 5,
+        "targets": 1,
+        "compounds": 7,
+        "ic50_exact": 0
+      },
+      "unreachable": {
+        "documents": 102,
+        "targets": 1,
+        "compounds": 253,
+        "ic50_exact": 24
+      }
+    },
+    "labeled_set": 7,
+    "retrievable_documents": 45
+  },
+  "Tyrosine protein kinase Src family": {
+    "strata": {
+      "author_ms": {
+        "documents": 109,
+        "targets": 10,
+        "compounds": 870,
+        "ic50_exact": 584
+      },
+      "no_pmid": {
+        "documents": 154,
+        "targets": 10,
+        "compounds": 3207,
+        "ic50_exact": 514
+      },
+      "oa_journal": {
+        "documents": 58,
+        "targets": 10,
+        "compounds": 191,
+        "ic50_exact": 154
+      },
+      "patent": {
+        "documents": 102,
+        "targets": 10,
+        "compounds": 2680,
+        "ic50_exact": 3833
+      },
+      "unreachable": {
+        "documents": 1538,
+        "targets": 10,
+        "compounds": 7757,
+        "ic50_exact": 6007
+      }
+    },
+    "labeled_set": 4571,
+    "retrievable_documents": 269
+  },
+  "Tyrosine protein kinase VEGFR family": {
+    "strata": {
+      "author_ms": {
+        "documents": 86,
+        "targets": 3,
+        "compounds": 620,
+        "ic50_exact": 469
+      },
+      "no_pmid": {
+        "documents": 110,
+        "targets": 3,
+        "compounds": 2775,
+        "ic50_exact": 318
+      },
+      "oa_journal": {
+        "documents": 47,
+        "targets": 3,
+        "compounds": 935,
+        "ic50_exact": 109
+      },
+      "patent": {
+        "documents": 129,
+        "targets": 3,
+        "compounds": 4644,
+        "ic50_exact": 4884
+      },
+      "unreachable": {
+        "documents": 1413,
+        "targets": 3,
+        "compounds": 10067,
+        "ic50_exact": 9280
+      }
+    },
+    "labeled_set": 5462,
+    "retrievable_documents": 262
+  },
+  "TK protein kinase group": {
+    "strata": {
+      "unreachable": {
+        "documents": 2,
+        "targets": 1,
+        "compounds": 5,
+        "ic50_exact": 0
+      }
+    },
+    "labeled_set": 0,
+    "retrievable_documents": 0
+  },
+  "Protein Kinase": {
+    "strata": {
+      "author_ms": {
+        "documents": 10,
+        "targets": 2,
+        "compounds": 232,
+        "ic50_exact": 0
+      },
+      "no_pmid": {
+        "documents": 69,
+        "targets": 3,
+        "compounds": 128,
+        "ic50_exact": 18
+      },
+      "oa_journal": {
+        "documents": 8,
+        "targets": 3,
+        "compounds": 31,
+        "ic50_exact": 0
+      },
+      "patent": {
+        "documents": 12,
+        "targets": 3,
+        "compounds": 1186,
+        "ic50_exact": 1114
+      },
+      "unreachable": {
+        "documents": 36,
+        "targets": 4,
+        "compounds": 88,
+        "ic50_exact": 28
+      }
+    },
+    "labeled_set": 1114,
+    "retrievable_documents": 30
+  }
+}

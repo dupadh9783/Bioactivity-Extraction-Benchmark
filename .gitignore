@@ -227,3 +227,7 @@ data/
 *.db
 *.sqlite
 *.jsonl
+# Phase 0 local artefacts (regenerable from pinned sources)
+data/raw/
+data/interim/
+data/cache/

@@ -1,0 +1,2473 @@
+{
+  "chembl_release": "37",
+  "pmc_snapshot": "2026-12-30",
+  "pmc_inventory": "2026-12-30T01-00Z",
+  "targets": {
+    "hpse": {
+      "uniprot": "Q9Y251",
+      "gene": "HPSE",
+      "role": "candidate",
+      "note": "The brief's lead candidate.",
+      "chembl_targets_all": [
+        {
+          "tid": 11653,
+          "chembl_id": "CHEMBL3921",
+          "pref_name": "Heparanase",
+          "target_type": "SINGLE PROTEIN",
+          "organism": "Homo sapiens"
+        }
+      ],
+      "chembl_targets_used": [
+        {
+          "tid": 11653,
+          "chembl_id": "CHEMBL3921",
+          "pref_name": "Heparanase",
+          "target_type": "SINGLE PROTEIN",
+          "organism": "Homo sapiens"
+        }
+      ],
+      "all_assays": {
+        "strata": {
+          "author_ms": {
+            "documents": 3,
+            "documents_with_pmid": 3,
+            "compounds": 96,
+            "activities": 106,
+            "ic50_exact": 90,
+            "ic50_any_relation": 90
+          },
+          "unreachable": {
+            "documents": 26,
+            "documents_with_pmid": 26,
+            "compounds": 434,
+            "activities": 655,
+            "ic50_exact": 416,
+            "ic50_any_relation": 492
+          }
+        },
+        "standard_types": {
+          "unreachable": {
+            "IC50": 492,
+            "Inhibition": 58,
+            "Kd": 38,
+            "Ki": 33,
+            "Activity": 31,
+            "Imax": 2,
+            "Ratio IC50": 1
+          },
+          "author_ms": {
+            "IC50": 90,
+            "Inhibition": 10,
+            "Activity": 6
+          }
+        },
+        "assay_types": {
+          "B": 506
+        }
+      },
+      "conf_ge_8": {
+        "strata": {
+          "author_ms": {
+            "documents": 3,
+            "documents_with_pmid": 3,
+            "compounds": 96,
+            "activities": 106,
+            "ic50_exact": 90,
+            "ic50_any_relation": 90
+          },
+          "unreachable": {
+            "documents": 26,
+            "documents_with_pmid": 26,
+            "compounds": 434,
+            "activities": 655,
+            "ic50_exact": 416,
+            "ic50_any_relation": 492
+          }
+        },
+        "standard_types": {
+          "unreachable": {
+            "IC50": 492,
+            "Inhibition": 58,
+            "Kd": 38,
+            "Ki": 33,
+            "Activity": 31,
+            "Imax": 2,
+            "Ratio IC50": 1
+          },
+          "author_ms": {
+            "IC50": 90,
+            "Inhibition": 10,
+            "Activity": 6
+          }
+        },
+        "assay_types": {
+          "B": 506
+        }
+      }
+    },
+    "cyp3a4": {
+      "uniprot": "P08684",
+      "gene": "CYP3A4",
+      "role": "candidate",
+      "note": "ADME target; inhibition data largely from DDI studies.",
+      "chembl_targets_all": [
+        {
+          "tid": 104999,
+          "chembl_id": "CHEMBL2111472",
+          "pref_name": "Cytochrome P450 3A4/3A5",
+          "target_type": "PROTEIN FAMILY",
+          "organism": "Homo sapiens"
+        },
+        {
+          "tid": 106175,
+          "chembl_id": "CHEMBL2364675",
+          "pref_name": "Cytochrome P450 3A",
+          "target_type": "PROTEIN FAMILY",
+          "organism": "Homo sapiens"
+        },
+        {
+          "tid": 119703,
+          "chembl_id": "CHEMBL4523986",
+          "pref_name": "Cytochrome P450",
+          "target_type": "PROTEIN FAMILY",
+          "organism": "Homo sapiens"
+        },
+        {
+          "tid": 17045,
+          "chembl_id": "CHEMBL340",
+          "pref_name": "Cytochrome P450 3A4",
+          "target_type": "SINGLE PROTEIN",
+          "organism": "Homo sapiens"
+        }
+      ],
+      "chembl_targets_used": [
+        {
+          "tid": 17045,
+          "chembl_id": "CHEMBL340",
+          "pref_name": "Cytochrome P450 3A4",
+          "target_type": "SINGLE PROTEIN",
+          "organism": "Homo sapiens"
+        }
+      ],
+      "all_assays": {
+        "strata": {
+          "author_ms": {
+            "documents": 195,
+            "documents_with_pmid": 195,
+            "compounds": 788,
+            "activities": 1282,
+            "ic50_exact": 261,
+            "ic50_any_relation": 462
+          },
+          "no_pmid": {
+            "documents": 34,
+            "documents_with_pmid": 0,
+            "compounds": 19441,
+            "activities": 33082,
+            "ic50_exact": 156,
+            "ic50_any_relation": 1079
+          },
+          "oa_journal": {
+            "documents": 161,
+            "documents_with_pmid": 161,
+            "compounds": 660,
+            "activities": 840,
+            "ic50_exact": 179,
+            "ic50_any_relation": 538
+          },
+          "patent": {
+            "documents": 64,
+            "documents_with_pmid": 0,
+            "compounds": 1263,
+            "activities": 2676,
+            "ic50_exact": 876,
+            "ic50_any_relation": 1669
+          },
+          "unreachable": {
+            "documents": 3008,
+            "documents_with_pmid": 3008,
+            "compounds": 14055,
+            "activities": 19358,
+            "ic50_exact": 5272,
+            "ic50_any_relation": 10139
+          }
+        },
+        "standard_types": {
+          "no_pmid": {
+            "AC50": 17143,
+            "Potency": 13692,
+            "IC50": 1079,
+            "Ki": 872,
+            "Activity": 178,
+            "Inhibition": 109,
+            "INH": 4,
+            "Drug metabolism": 2,
+            "CL": 1,
+            "Km": 1,
+            "Vmax": 1
+          },
+          "unreachable": {
+            "IC50": 10139,
+            "Inhibition": 4587,
+            "Activity": 1516,
+            "Drug metabolism": 510,
+            "INH": 480,
+            "TDI": 478,
+            "Ratio IC50": 299,
+            "FC": 245,
+            "Ki": 223,
+            "Stability": 131,
+            "Kinact": 110,
+            "Ratio": 74,
+            "Log 1/Km": 58,
+            "T1/2": 56,
+            "Compound recovery": 54,
+            "K": 46,
+            "Kobs": 39,
+            "EC50": 35,
+            "Km": 34,
+            "mechanism based inhibition": 34,
+            "CL": 33,
+            "Vmax": 27,
+            "Rate of oxidation": 18,
+            "Emax": 15,
+            "Vmax/Km": 14,
+            "IC20": 13,
+            "Retention_time": 12,
+            "Inhibitory index": 9,
+            "Kcat": 8,
+            "max activation": 8,
+            "IC": 7,
+            "Ks": 7,
+            "Fm": 6,
+            "Partition ratio": 5,
+            "NOAEL": 4,
+            "t1/2": 4,
+            "CL free": 3,
+            "Kd": 3,
+            "Control of P-450 marker": 2,
+            "IC5": 2,
+            "Vmax(app)": 2,
+            "Cmax": 1,
+            "Drug uptake": 1,
+            "Kdiss": 1,
+            "Log IC50": 1,
+            "PPB": 1,
+            "Selectivity ratio": 1,
+            "kinact": 1,
+            "pIC50": 1
+          },
+          "patent": {
+            "IC50": 1669,
+            "k_off": 499,
+            "kon": 499,
+            "Inhibition": 9
+          },
+          "oa_journal": {
+            "IC50": 538,
+            "Inhibition": 161,
+            "Activity": 60,
+            "TDI": 16,
+            "T1/2": 15,
+            "Drug metabolism": 14,
+            "INH": 9,
+            "FC": 8,
+            "Ratio": 7,
+            "EC50": 5,
+            "Kd": 2,
+            "NOAEL": 2,
+            "Ki": 1,
+            "Kinact": 1,
+            "Stability": 1
+          },
+          "author_ms": {
+            "IC50": 462,
+            "Inhibition": 435,
+            "Activity": 90,
+            "Kcat": 36,
+            "Km": 36,
+            "K": 33,
+            "Ki": 31,
+            "Ks": 24,
+            "CL": 20,
+            "Ratio": 18,
+            "Delta Tm": 16,
+            "INH": 13,
+            "Kd": 13,
+            "FC": 11,
+            "deltaA": 9,
+            "IC90": 8,
+            "Tm": 8,
+            "TDI": 6,
+            "EC50": 5,
+            "Drug metabolism": 2,
+            "Ratio IC50": 2,
+            "Stability": 2,
+            "Emax": 1,
+            "Imax": 1
+          }
+        },
+        "assay_types": {
+          "A": 5861,
+          "B": 894
+        }
+      },
+      "conf_ge_8": {
+        "strata": {
+          "author_ms": {
+            "documents": 195,
+            "documents_with_pmid": 195,
+            "compounds": 788,
+            "activities": 1282,
+            "ic50_exact": 261,
+            "ic50_any_relation": 462
+          },
+          "no_pmid": {
+            "documents": 34,
+            "documents_with_pmid": 0,
+            "compounds": 19441,
+            "activities": 33082,
+            "ic50_exact": 156,
+            "ic50_any_relation": 1079
+          },
+          "oa_journal": {
+            "documents": 161,
+            "documents_with_pmid": 161,
+            "compounds": 660,
+            "activities": 840,
+            "ic50_exact": 179,
+            "ic50_any_relation": 538
+          },
+          "patent": {
+            "documents": 64,
+            "documents_with_pmid": 0,
+            "compounds": 1263,
+            "activities": 2676,
+            "ic50_exact": 876,
+            "ic50_any_relation": 1669
+          },
+          "unreachable": {
+            "documents": 3008,
+            "documents_with_pmid": 3008,
+            "compounds": 14055,
+            "activities": 19358,
+            "ic50_exact": 5272,
+            "ic50_any_relation": 10139
+          }
+        },
+        "standard_types": {
+          "no_pmid": {
+            "AC50": 17143,
+            "Potency": 13692,
+            "IC50": 1079,
+            "Ki": 872,
+            "Activity": 178,
+            "Inhibition": 109,
+            "INH": 4,
+            "Drug metabolism": 2,
+            "CL": 1,
+            "Km": 1,
+            "Vmax": 1
+          },
+          "unreachable": {
+            "IC50": 10139,
+            "Inhibition": 4587,
+            "Activity": 1516,
+            "Drug metabolism": 510,
+            "INH": 480,
+            "TDI": 478,
+            "Ratio IC50": 299,
+            "FC": 245,
+            "Ki": 223,
+            "Stability": 131,
+            "Kinact": 110,
+            "Ratio": 74,
+            "Log 1/Km": 58,
+            "T1/2": 56,
+            "Compound recovery": 54,
+            "K": 46,
+            "Kobs": 39,
+            "EC50": 35,
+            "Km": 34,
+            "mechanism based inhibition": 34,
+            "CL": 33,
+            "Vmax": 27,
+            "Rate of oxidation": 18,
+            "Emax": 15,
+            "Vmax/Km": 14,
+            "IC20": 13,
+            "Retention_time": 12,
+            "Inhibitory index": 9,
+            "Kcat": 8,
+            "max activation": 8,
+            "IC": 7,
+            "Ks": 7,
+            "Fm": 6,
+            "Partition ratio": 5,
+            "NOAEL": 4,
+            "t1/2": 4,
+            "CL free": 3,
+            "Kd": 3,
+            "Control of P-450 marker": 2,
+            "IC5": 2,
+            "Vmax(app)": 2,
+            "Cmax": 1,
+            "Drug uptake": 1,
+            "Kdiss": 1,
+            "Log IC50": 1,
+            "PPB": 1,
+            "Selectivity ratio": 1,
+            "kinact": 1,
+            "pIC50": 1
+          },
+          "patent": {
+            "IC50": 1669,
+            "k_off": 499,
+            "kon": 499,
+            "Inhibition": 9
+          },
+          "oa_journal": {
+            "IC50": 538,
+            "Inhibition": 161,
+            "Activity": 60,
+            "TDI": 16,
+            "T1/2": 15,
+            "Drug metabolism": 14,
+            "INH": 9,
+            "FC": 8,
+            "Ratio": 7,
+            "EC50": 5,
+            "Kd": 2,
+            "NOAEL": 2,
+            "Ki": 1,
+            "Kinact": 1,
+            "Stability": 1
+          },
+          "author_ms": {
+            "IC50": 462,
+            "Inhibition": 435,
+            "Activity": 90,
+            "Kcat": 36,
+            "Km": 36,
+            "K": 33,
+            "Ki": 31,
+            "Ks": 24,
+            "CL": 20,
+            "Ratio": 18,
+            "Delta Tm": 16,
+            "INH": 13,
+            "Kd": 13,
+            "FC": 11,
+            "deltaA": 9,
+            "IC90": 8,
+            "Tm": 8,
+            "TDI": 6,
+            "EC50": 5,
+            "Drug metabolism": 2,
+            "Ratio IC50": 2,
+            "Stability": 2,
+            "Emax": 1,
+            "Imax": 1
+          }
+        },
+        "assay_types": {
+          "A": 5861,
+          "B": 894
+        }
+      }
+    },
+    "cyp2d6": {
+      "uniprot": "P10635",
+      "gene": "CYP2D6",
+      "role": "candidate",
+      "note": "",
+      "chembl_targets_all": [
+        {
+          "tid": 119703,
+          "chembl_id": "CHEMBL4523986",
+          "pref_name": "Cytochrome P450",
+          "target_type": "PROTEIN FAMILY",
+          "organism": "Homo sapiens"
+        },
+        {
+          "tid": 11365,
+          "chembl_id": "CHEMBL289",
+          "pref_name": "Cytochrome P450 2D6",
+          "target_type": "SINGLE PROTEIN",
+          "organism": "Homo sapiens"
+        }
+      ],
+      "chembl_targets_used": [
+        {
+          "tid": 11365,
+          "chembl_id": "CHEMBL289",
+          "pref_name": "Cytochrome P450 2D6",
+          "target_type": "SINGLE PROTEIN",
+          "organism": "Homo sapiens"
+        }
+      ],
+      "all_assays": {
+        "strata": {
+          "author_ms": {
+            "documents": 179,
+            "documents_with_pmid": 179,
+            "compounds": 612,
+            "activities": 700,
+            "ic50_exact": 107,
+            "ic50_any_relation": 291
+          },
+          "no_pmid": {
+            "documents": 28,
+            "documents_with_pmid": 0,
+            "compounds": 17506,
+            "activities": 22644,
+            "ic50_exact": 86,
+            "ic50_any_relation": 904
+          },
+          "oa_journal": {
+            "documents": 135,
+            "documents_with_pmid": 135,
+            "compounds": 442,
+            "activities": 494,
+            "ic50_exact": 78,
+            "ic50_any_relation": 264
+          },
+          "patent": {
+            "documents": 55,
+            "documents_with_pmid": 0,
+            "compounds": 675,
+            "activities": 2149,
+            "ic50_exact": 415,
+            "ic50_any_relation": 956
+          },
+          "unreachable": {
+            "documents": 2458,
+            "documents_with_pmid": 2458,
+            "compounds": 9256,
+            "activities": 10663,
+            "ic50_exact": 2749,
+            "ic50_any_relation": 6269
+          }
+        },
+        "standard_types": {
+          "no_pmid": {
+            "AC50": 17143,
+            "Potency": 3649,
+            "IC50": 904,
+            "Ki": 871,
+            "Activity": 51,
+            "Inhibition": 19,
+            "INH": 4,
+            "CL": 1,
+            "Km": 1,
+            "Vmax": 1
+          },
+          "unreachable": {
+            "IC50": 6269,
+            "Inhibition": 2801,
+            "Activity": 476,
+            "INH": 271,
+            "Drug metabolism": 183,
+            "Ki": 176,
+            "FC": 151,
+            "TDI": 106,
+            "Km": 34,
+            "Vmax": 31,
+            "Compound recovery": 29,
+            "EC50": 23,
+            "Ratio IC50": 23,
+            "CL": 22,
+            "IC20": 13,
+            "Kinact": 9,
+            "Stability": 9,
+            "T1/2": 8,
+            "IC": 7,
+            "PPB": 4,
+            "Drug uptake": 3,
+            "Vmax/Km": 3,
+            "Control of P-450 marker": 2,
+            "PB": 2,
+            "Ratio": 2,
+            "Activation": 1,
+            "Fm": 1,
+            "Ks": 1,
+            "Partition ratio": 1,
+            "Retention_time": 1,
+            "mechanism based inhibition": 1
+          },
+          "patent": {
+            "IC50": 956,
+            "k_off": 593,
+            "kon": 593,
+            "Inhibition": 7
+          },
+          "author_ms": {
+            "Inhibition": 355,
+            "IC50": 291,
+            "INH": 12,
+            "IC90": 8,
+            "Activity": 7,
+            "Ki": 7,
+            "FC": 5,
+            "EC50": 3,
+            "TDI": 3,
+            "Kinact": 2,
+            "Ratio": 2,
+            "Ratio IC50": 2,
+            "Stability": 2,
+            "Drug metabolism": 1
+          },
+          "oa_journal": {
+            "IC50": 264,
+            "Inhibition": 137,
+            "Activity": 42,
+            "Drug metabolism": 19,
+            "INH": 9,
+            "T1/2": 9,
+            "TDI": 9,
+            "Kd": 2,
+            "Ki": 2,
+            "FC": 1
+          }
+        },
+        "assay_types": {
+          "A": 2978,
+          "B": 457
+        }
+      },
+      "conf_ge_8": {
+        "strata": {
+          "author_ms": {
+            "documents": 179,
+            "documents_with_pmid": 179,
+            "compounds": 612,
+            "activities": 700,
+            "ic50_exact": 107,
+            "ic50_any_relation": 291
+          },
+          "no_pmid": {
+            "documents": 28,
+            "documents_with_pmid": 0,
+            "compounds": 17506,
+            "activities": 22644,
+            "ic50_exact": 86,
+            "ic50_any_relation": 904
+          },
+          "oa_journal": {
+            "documents": 135,
+            "documents_with_pmid": 135,
+            "compounds": 442,
+            "activities": 494,
+            "ic50_exact": 78,
+            "ic50_any_relation": 264
+          },
+          "patent": {
+            "documents": 55,
+            "documents_with_pmid": 0,
+            "compounds": 675,
+            "activities": 2149,
+            "ic50_exact": 415,
+            "ic50_any_relation": 956
+          },
+          "unreachable": {
+            "documents": 2458,
+            "documents_with_pmid": 2458,
+            "compounds": 9256,
+            "activities": 10663,
+            "ic50_exact": 2749,
+            "ic50_any_relation": 6269
+          }
+        },
+        "standard_types": {
+          "no_pmid": {
+            "AC50": 17143,
+            "Potency": 3649,
+            "IC50": 904,
+            "Ki": 871,
+            "Activity": 51,
+            "Inhibition": 19,
+            "INH": 4,
+            "CL": 1,
+            "Km": 1,
+            "Vmax": 1
+          },
+          "unreachable": {
+            "IC50": 6269,
+            "Inhibition": 2801,
+            "Activity": 476,
+            "INH": 271,
+            "Drug metabolism": 183,
+            "Ki": 176,
+            "FC": 151,
+            "TDI": 106,
+            "Km": 34,
+            "Vmax": 31,
+            "Compound recovery": 29,
+            "EC50": 23,
+            "Ratio IC50": 23,
+            "CL": 22,
+            "IC20": 13,
+            "Kinact": 9,
+            "Stability": 9,
+            "T1/2": 8,
+            "IC": 7,
+            "PPB": 4,
+            "Drug uptake": 3,
+            "Vmax/Km": 3,
+            "Control of P-450 marker": 2,
+            "PB": 2,
+            "Ratio": 2,
+            "Activation": 1,
+            "Fm": 1,
+            "Ks": 1,
+            "Partition ratio": 1,
+            "Retention_time": 1,
+            "mechanism based inhibition": 1
+          },
+          "patent": {
+            "IC50": 956,
+            "k_off": 593,
+            "kon": 593,
+            "Inhibition": 7
+          },
+          "author_ms": {
+            "Inhibition": 355,
+            "IC50": 291,
+            "INH": 12,
+            "IC90": 8,
+            "Activity": 7,
+            "Ki": 7,
+            "FC": 5,
+            "EC50": 3,
+            "TDI": 3,
+            "Kinact": 2,
+            "Ratio": 2,
+            "Ratio IC50": 2,
+            "Stability": 2,
+            "Drug metabolism": 1
+          },
+          "oa_journal": {
+            "IC50": 264,
+            "Inhibition": 137,
+            "Activity": 42,
+            "Drug metabolism": 19,
+            "INH": 9,
+            "T1/2": 9,
+            "TDI": 9,
+            "Kd": 2,
+            "Ki": 2,
+            "FC": 1
+          }
+        },
+        "assay_types": {
+          "A": 2978,
+          "B": 457
+        }
+      }
+    },
+    "cyp2c9": {
+      "uniprot": "P11712",
+      "gene": "CYP2C9",
+      "role": "candidate",
+      "note": "",
+      "chembl_targets_all": [
+        {
+          "tid": 119703,
+          "chembl_id": "CHEMBL4523986",
+          "pref_name": "Cytochrome P450",
+          "target_type": "PROTEIN FAMILY",
+          "organism": "Homo sapiens"
+        },
+        {
+          "tid": 12911,
+          "chembl_id": "CHEMBL3397",
+          "pref_name": "Cytochrome P450 2C9",
+          "target_type": "SINGLE PROTEIN",
+          "organism": "Homo sapiens"
+        }
+      ],
+      "chembl_targets_used": [
+        {
+          "tid": 12911,
+          "chembl_id": "CHEMBL3397",
+          "pref_name": "Cytochrome P450 2C9",
+          "target_type": "SINGLE PROTEIN",
+          "organism": "Homo sapiens"
+        }
+      ],
+      "all_assays": {
+        "strata": {
+          "author_ms": {
+            "documents": 172,
+            "documents_with_pmid": 172,
+            "compounds": 596,
+            "activities": 668,
+            "ic50_exact": 125,
+            "ic50_any_relation": 276
+          },
+          "no_pmid": {
+            "documents": 29,
+            "documents_with_pmid": 0,
+            "compounds": 17570,
+            "activities": 22068,
+            "ic50_exact": 66,
+            "ic50_any_relation": 904
+          },
+          "oa_journal": {
+            "documents": 131,
+            "documents_with_pmid": 131,
+            "compounds": 452,
+            "activities": 481,
+            "ic50_exact": 131,
+            "ic50_any_relation": 278
+          },
+          "patent": {
+            "documents": 56,
+            "documents_with_pmid": 0,
+            "compounds": 653,
+            "activities": 1302,
+            "ic50_exact": 299,
+            "ic50_any_relation": 730
+          },
+          "unreachable": {
+            "documents": 2336,
+            "documents_with_pmid": 2336,
+            "compounds": 8114,
+            "activities": 9395,
+            "ic50_exact": 2534,
+            "ic50_any_relation": 5332
+          }
+        },
+        "standard_types": {
+          "no_pmid": {
+            "AC50": 17143,
+            "Potency": 3082,
+            "IC50": 904,
+            "Ki": 871,
+            "Inhibition": 47,
+            "Activity": 17,
+            "INH": 4
+          },
+          "unreachable": {
+            "IC50": 5332,
+            "Inhibition": 2595,
+            "Activity": 509,
+            "INH": 268,
+            "FC": 152,
+            "Ki": 141,
+            "Drug metabolism": 128,
+            "TDI": 111,
+            "EC50": 32,
+            "Stability": 28,
+            "Ratio IC50": 19,
+            "Km": 12,
+            "Vmax": 11,
+            "CL": 10,
+            "mechanism based inhibition": 7,
+            "T1/2": 5,
+            "Kinact": 4,
+            "Activation": 3,
+            "CLH": 3,
+            "NT": 3,
+            "Ratio": 3,
+            "pIC50": 3,
+            "Compound recovery": 2,
+            "Control of P-450 marker": 2,
+            "Fm": 2,
+            "Kcat": 2,
+            "Kcat/Km": 2,
+            "Partition ratio": 2,
+            "IC5": 1,
+            "Kd": 1,
+            "Retention_time": 1,
+            "Vmax/Km": 1
+          },
+          "patent": {
+            "IC50": 730,
+            "k_off": 282,
+            "kon": 282,
+            "Inhibition": 8
+          },
+          "author_ms": {
+            "Inhibition": 332,
+            "IC50": 276,
+            "Ki": 26,
+            "INH": 12,
+            "IC90": 8,
+            "EC50": 4,
+            "TDI": 3,
+            "Activity": 2,
+            "Ks": 2,
+            "Stability": 2,
+            "Drug metabolism": 1
+          },
+          "oa_journal": {
+            "IC50": 278,
+            "Inhibition": 132,
+            "Activity": 37,
+            "INH": 9,
+            "T1/2": 9,
+            "TDI": 9,
+            "Drug metabolism": 6,
+            "FC": 1
+          }
+        },
+        "assay_types": {
+          "A": 2863,
+          "B": 292
+        }
+      },
+      "conf_ge_8": {
+        "strata": {
+          "author_ms": {
+            "documents": 172,
+            "documents_with_pmid": 172,
+            "compounds": 596,
+            "activities": 668,
+            "ic50_exact": 125,
+            "ic50_any_relation": 276
+          },
+          "no_pmid": {
+            "documents": 29,
+            "documents_with_pmid": 0,
+            "compounds": 17570,
+            "activities": 22068,
+            "ic50_exact": 66,
+            "ic50_any_relation": 904
+          },
+          "oa_journal": {
+            "documents": 131,
+            "documents_with_pmid": 131,
+            "compounds": 452,
+            "activities": 481,
+            "ic50_exact": 131,
+            "ic50_any_relation": 278
+          },
+          "patent": {
+            "documents": 56,
+            "documents_with_pmid": 0,
+            "compounds": 653,
+            "activities": 1302,
+            "ic50_exact": 299,
+            "ic50_any_relation": 730
+          },
+          "unreachable": {
+            "documents": 2336,
+            "documents_with_pmid": 2336,
+            "compounds": 8114,
+            "activities": 9395,
+            "ic50_exact": 2534,
+            "ic50_any_relation": 5332
+          }
+        },
+        "standard_types": {
+          "no_pmid": {
+            "AC50": 17143,
+            "Potency": 3082,
+            "IC50": 904,
+            "Ki": 871,
+            "Inhibition": 47,
+            "Activity": 17,
+            "INH": 4
+          },
+          "unreachable": {
+            "IC50": 5332,
+            "Inhibition": 2595,
+            "Activity": 509,
+            "INH": 268,
+            "FC": 152,
+            "Ki": 141,
+            "Drug metabolism": 128,
+            "TDI": 111,
+            "EC50": 32,
+            "Stability": 28,
+            "Ratio IC50": 19,
+            "Km": 12,
+            "Vmax": 11,
+            "CL": 10,
+            "mechanism based inhibition": 7,
+            "T1/2": 5,
+            "Kinact": 4,
+            "Activation": 3,
+            "CLH": 3,
+            "NT": 3,
+            "Ratio": 3,
+            "pIC50": 3,
+            "Compound recovery": 2,
+            "Control of P-450 marker": 2,
+            "Fm": 2,
+            "Kcat": 2,
+            "Kcat/Km": 2,
+            "Partition ratio": 2,
+            "IC5": 1,
+            "Kd": 1,
+            "Retention_time": 1,
+            "Vmax/Km": 1
+          },
+          "patent": {
+            "IC50": 730,
+            "k_off": 282,
+            "kon": 282,
+            "Inhibition": 8
+          },
+          "author_ms": {
+            "Inhibition": 332,
+            "IC50": 276,
+            "Ki": 26,
+            "INH": 12,
+            "IC90": 8,
+            "EC50": 4,
+            "TDI": 3,
+            "Activity": 2,
+            "Ks": 2,
+            "Stability": 2,
+            "Drug metabolism": 1
+          },
+          "oa_journal": {
+            "IC50": 278,
+            "Inhibition": 132,
+            "Activity": 37,
+            "INH": 9,
+            "T1/2": 9,
+            "TDI": 9,
+            "Drug metabolism": 6,
+            "FC": 1
+          }
+        },
+        "assay_types": {
+          "A": 2863,
+          "B": 292
+        }
+      }
+    },
+    "alk": {
+      "uniprot": "Q9UM73",
+      "gene": "ALK",
+      "role": "candidate",
+      "note": "Oncology kinase; mixed biochemical and cell-based readouts.",
+      "chembl_targets_all": [
+        {
+          "tid": 105079,
+          "chembl_id": "CHEMBL2111387",
+          "pref_name": "NPM/ALK (Nucleophosmin/ALK tyrosine kinase receptor)",
+          "target_type": "CHIMERIC PROTEIN",
+          "organism": "Homo sapiens"
+        },
+        {
+          "tid": 117043,
+          "chembl_id": "CHEMBL3883330",
+          "pref_name": "EML4-ALK",
+          "target_type": "CHIMERIC PROTEIN",
+          "organism": "Homo sapiens"
+        },
+        {
+          "tid": 121406,
+          "chembl_id": "CHEMBL5465388",
+          "pref_name": "ALK-TFG",
+          "target_type": "CHIMERIC PROTEIN",
+          "organism": "Homo sapiens"
+        },
+        {
+          "tid": 121407,
+          "chembl_id": "CHEMBL5465389",
+          "pref_name": "ALK-KLC1",
+          "target_type": "CHIMERIC PROTEIN",
+          "organism": "Homo sapiens"
+        },
+        {
+          "tid": 121408,
+          "chembl_id": "CHEMBL5465390",
+          "pref_name": "ALK-KIF5B",
+          "target_type": "CHIMERIC PROTEIN",
+          "organism": "Homo sapiens"
+        },
+        {
+          "tid": 121409,
+          "chembl_id": "CHEMBL5465391",
+          "pref_name": "ALK-TPM1",
+          "target_type": "CHIMERIC PROTEIN",
+          "organism": "Homo sapiens"
+        },
+        {
+          "tid": 121410,
+          "chembl_id": "CHEMBL5465392",
+          "pref_name": "ALK-TPM3",
+          "target_type": "CHIMERIC PROTEIN",
+          "organism": "Homo sapiens"
+        },
+        {
+          "tid": 118386,
+          "chembl_id": "CHEMBL4296165",
+          "pref_name": "Protein cereblon/ALK tyrosine kinase receptor/Nucleophosmin",
+          "target_type": "PROTEIN-PROTEIN INTERACTION",
+          "organism": "Homo sapiens"
+        },
+        {
+          "tid": 118387,
+          "chembl_id": "CHEMBL4296166",
+          "pref_name": "Protein cereblon/ALK tyrosine kinase receptor/Echinoderm microtubule-associated protein-like 4",
+          "target_type": "PROTEIN-PROTEIN INTERACTION",
+          "organism": "Homo sapiens"
+        },
+        {
+          "tid": 119460,
+          "chembl_id": "CHEMBL4523743",
+          "pref_name": "von Hippel-Lindau disease tumor suppressor/ALK tyrosine kinase receptor",
+          "target_type": "PROTEIN-PROTEIN INTERACTION",
+          "organism": "Homo sapiens"
+        },
+        {
+          "tid": 120257,
+          "chembl_id": "CHEMBL4748220",
+          "pref_name": "von Hippel-Lindau disease tumor suppressor/ALK tyrosine kinase receptor/Nucleophosmin",
+          "target_type": "PROTEIN-PROTEIN INTERACTION",
+          "organism": "Homo sapiens"
+        },
+        {
+          "tid": 120269,
+          "chembl_id": "CHEMBL4748232",
+          "pref_name": "von Hippel-Lindau disease tumor suppressor/ALK tyrosine kinase receptor/Echinoderm microtubule-associated protein-like 4",
+          "target_type": "PROTEIN-PROTEIN INTERACTION",
+          "organism": "Homo sapiens"
+        },
+        {
+          "tid": 120501,
+          "chembl_id": "CHEMBL4879537",
+          "pref_name": "Protein cereblon/ALK tyrosine kinase receptor",
+          "target_type": "PROTEIN-PROTEIN INTERACTION",
+          "organism": "Homo sapiens"
+        },
+        {
+          "tid": 122610,
+          "chembl_id": "CHEMBL6066842",
+          "pref_name": "Glucose-induced degradation protein 4 homolog/EML4-ALK",
+          "target_type": "PROTEIN-PROTEIN INTERACTION",
+          "organism": "Homo sapiens"
+        },
+        {
+          "tid": 122630,
+          "chembl_id": "CHEMBL6066862",
+          "pref_name": "ZYG11B/ZER1/EML4-ALK",
+          "target_type": "PROTEIN-PROTEIN INTERACTION",
+          "organism": "Homo sapiens"
+        },
+        {
+          "tid": 123393,
+          "chembl_id": "CHEMBL6193829",
+          "pref_name": "UBR/ALK tyrosine kinase receptor/Echinoderm microtubule-associated protein-like 4",
+          "target_type": "PROTEIN-PROTEIN INTERACTION",
+          "organism": "Homo sapiens"
+        },
+        {
+          "tid": 123400,
+          "chembl_id": "CHEMBL6193836",
+          "pref_name": "Glucose-induced degradation protein 4 homolog/ALK tyrosine kinase receptor",
+          "target_type": "PROTEIN-PROTEIN INTERACTION",
+          "organism": "Homo sapiens"
+        },
+        {
+          "tid": 123949,
+          "chembl_id": "CHEMBL6195606",
+          "pref_name": "E3 ubiquitin-protein ligase RNF126/ALK tyrosine kinase receptor/Echinoderm microtubule-associated protein-like 4",
+          "target_type": "PROTEIN-PROTEIN INTERACTION",
+          "organism": "Homo sapiens"
+        },
+        {
+          "tid": 100417,
+          "chembl_id": "CHEMBL4247",
+          "pref_name": "ALK tyrosine kinase receptor",
+          "target_type": "SINGLE PROTEIN",
+          "organism": "Homo sapiens"
+        }
+      ],
+      "chembl_targets_used": [
+        {
+          "tid": 100417,
+          "chembl_id": "CHEMBL4247",
+          "pref_name": "ALK tyrosine kinase receptor",
+          "target_type": "SINGLE PROTEIN",
+          "organism": "Homo sapiens"
+        }
+      ],
+      "all_assays": {
+        "strata": {
+          "author_ms": {
+            "documents": 49,
+            "documents_with_pmid": 49,
+            "compounds": 193,
+            "activities": 336,
+            "ic50_exact": 106,
+            "ic50_any_relation": 112
+          },
+          "no_pmid": {
+            "documents": 85,
+            "documents_with_pmid": 0,
+            "compounds": 1298,
+            "activities": 1983,
+            "ic50_exact": 38,
+            "ic50_any_relation": 52
+          },
+          "oa_journal": {
+            "documents": 22,
+            "documents_with_pmid": 22,
+            "compounds": 58,
+            "activities": 130,
+            "ic50_exact": 53,
+            "ic50_any_relation": 62
+          },
+          "patent": {
+            "documents": 42,
+            "documents_with_pmid": 0,
+            "compounds": 1063,
+            "activities": 3022,
+            "ic50_exact": 1208,
+            "ic50_any_relation": 1437
+          },
+          "unreachable": {
+            "documents": 438,
+            "documents_with_pmid": 438,
+            "compounds": 2199,
+            "activities": 4367,
+            "ic50_exact": 2398,
+            "ic50_any_relation": 2746
+          }
+        },
+        "standard_types": {
+          "unreachable": {
+            "IC50": 2746,
+            "Inhibition": 676,
+            "Residual Activity": 316,
+            "Activity": 170,
+            "Kd": 134,
+            "Ki": 121,
+            "CC50": 83,
+            "Ratio IC50": 62,
+            "GI50": 14,
+            "Residual activity": 9,
+            "EC50": 7,
+            "Km": 6,
+            "Ratio": 5,
+            "Vmax": 5,
+            "Emax": 4,
+            "DC50": 3,
+            "Ka": 2,
+            "ED50": 1,
+            "RBA": 1,
+            "Ratio Ki": 1,
+            "TDI": 1
+          },
+          "patent": {
+            "IC50": 1437,
+            "k_off": 735,
+            "kon": 735,
+            "Ki": 59,
+            "Kd": 22,
+            "Inhibition": 18,
+            "Activity": 16
+          },
+          "no_pmid": {
+            "Ki": 765,
+            "Inhibition": 755,
+            "% Control": 324,
+            "IC50": 52,
+            "% of control": 49,
+            "Activity": 16,
+            "% of inhibition": 8,
+            "% Ctrl": 3,
+            "Kd": 3,
+            "% binding": 2,
+            "% residual kinase activity": 2,
+            "Effect": 2,
+            "% Residual activity with Skepinone-L": 1,
+            "activity": 1
+          },
+          "author_ms": {
+            "IC50": 112,
+            "Activity": 97,
+            "Inhibition": 67,
+            "Kd": 54,
+            "Ratio IC50": 3,
+            "EC50": 2,
+            "Ki": 1
+          },
+          "oa_journal": {
+            "IC50": 62,
+            "Inhibition": 37,
+            "Activity": 16,
+            "Ratio IC50": 9,
+            "FC": 3,
+            "Kd": 2,
+            "DC50": 1
+          }
+        },
+        "assay_types": {
+          "B": 3795,
+          "F": 8
+        }
+      },
+      "conf_ge_8": {
+        "strata": {
+          "author_ms": {
+            "documents": 49,
+            "documents_with_pmid": 49,
+            "compounds": 193,
+            "activities": 336,
+            "ic50_exact": 106,
+            "ic50_any_relation": 112
+          },
+          "no_pmid": {
+            "documents": 85,
+            "documents_with_pmid": 0,
+            "compounds": 1298,
+            "activities": 1983,
+            "ic50_exact": 38,
+            "ic50_any_relation": 52
+          },
+          "oa_journal": {
+            "documents": 22,
+            "documents_with_pmid": 22,
+            "compounds": 58,
+            "activities": 130,
+            "ic50_exact": 53,
+            "ic50_any_relation": 62
+          },
+          "patent": {
+            "documents": 42,
+            "documents_with_pmid": 0,
+            "compounds": 1063,
+            "activities": 3022,
+            "ic50_exact": 1208,
+            "ic50_any_relation": 1437
+          },
+          "unreachable": {
+            "documents": 438,
+            "documents_with_pmid": 438,
+            "compounds": 2199,
+            "activities": 4367,
+            "ic50_exact": 2398,
+            "ic50_any_relation": 2746
+          }
+        },
+        "standard_types": {
+          "unreachable": {
+            "IC50": 2746,
+            "Inhibition": 676,
+            "Residual Activity": 316,
+            "Activity": 170,
+            "Kd": 134,
+            "Ki": 121,
+            "CC50": 83,
+            "Ratio IC50": 62,
+            "GI50": 14,
+            "Residual activity": 9,
+            "EC50": 7,
+            "Km": 6,
+            "Ratio": 5,
+            "Vmax": 5,
+            "Emax": 4,
+            "DC50": 3,
+            "Ka": 2,
+            "ED50": 1,
+            "RBA": 1,
+            "Ratio Ki": 1,
+            "TDI": 1
+          },
+          "patent": {
+            "IC50": 1437,
+            "k_off": 735,
+            "kon": 735,
+            "Ki": 59,
+            "Kd": 22,
+            "Inhibition": 18,
+            "Activity": 16
+          },
+          "no_pmid": {
+            "Ki": 765,
+            "Inhibition": 755,
+            "% Control": 324,
+            "IC50": 52,
+            "% of control": 49,
+            "Activity": 16,
+            "% of inhibition": 8,
+            "% Ctrl": 3,
+            "Kd": 3,
+            "% binding": 2,
+            "% residual kinase activity": 2,
+            "Effect": 2,
+            "% Residual activity with Skepinone-L": 1,
+            "activity": 1
+          },
+          "author_ms": {
+            "IC50": 112,
+            "Activity": 97,
+            "Inhibition": 67,
+            "Kd": 54,
+            "Ratio IC50": 3,
+            "EC50": 2,
+            "Ki": 1
+          },
+          "oa_journal": {
+            "IC50": 62,
+            "Inhibition": 37,
+            "Activity": 16,
+            "Ratio IC50": 9,
+            "FC": 3,
+            "Kd": 2,
+            "DC50": 1
+          }
+        },
+        "assay_types": {
+          "B": 3795,
+          "F": 8
+        }
+      }
+    },
+    "egfr": {
+      "uniprot": "P00533",
+      "gene": "EGFR",
+      "role": "calibration",
+      "note": "Data-rich kinase, heterogeneous assays.",
+      "chembl_targets_all": [
+        {
+          "tid": 108140,
+          "chembl_id": "CHEMBL3137284",
+          "pref_name": "MER intracellular domain/EGFR extracellular domain chimera",
+          "target_type": "CHIMERIC PROTEIN",
+          "organism": "Homo sapiens"
+        },
+        {
+          "tid": 104942,
+          "chembl_id": "CHEMBL2111431",
+          "pref_name": "Epidermal growth factor receptor and ErbB2 (HER1 and HER2)",
+          "target_type": "PROTEIN FAMILY",
+          "organism": "Homo sapiens"
+        },
+        {
+          "tid": 105744,
+          "chembl_id": "CHEMBL2363049",
+          "pref_name": "Epidermal growth factor receptor",
+          "target_type": "PROTEIN FAMILY",
+          "organism": "Homo sapiens"
+        },
+        {
+          "tid": 119397,
+          "chembl_id": "CHEMBL4523680",
+          "pref_name": "Protein cereblon/Epidermal growth factor receptor",
+          "target_type": "PROTEIN-PROTEIN INTERACTION",
+          "organism": "Homo sapiens"
+        },
+        {
+          "tid": 119464,
+          "chembl_id": "CHEMBL4523747",
+          "pref_name": "EGFR/PPP1CA",
+          "target_type": "PROTEIN-PROTEIN INTERACTION",
+          "organism": "Homo sapiens"
+        },
+        {
+          "tid": 119715,
+          "chembl_id": "CHEMBL4523998",
+          "pref_name": "von Hippel-Lindau disease tumor suppressor/Epidermal growth factor receptor",
+          "target_type": "PROTEIN-PROTEIN INTERACTION",
+          "organism": "Homo sapiens"
+        },
+        {
+          "tid": 120304,
+          "chembl_id": "CHEMBL4802031",
+          "pref_name": "Baculoviral IAP repeat-containing protein 2/Epidermal growth factor receptor",
+          "target_type": "PROTEIN-PROTEIN INTERACTION",
+          "organism": "Homo sapiens"
+        },
+        {
+          "tid": 121506,
+          "chembl_id": "CHEMBL5465557",
+          "pref_name": "CCN2-EGFR",
+          "target_type": "PROTEIN-PROTEIN INTERACTION",
+          "organism": "Homo sapiens"
+        },
+        {
+          "tid": 122607,
+          "chembl_id": "CHEMBL6066839",
+          "pref_name": "Microtubule-associated protein 1 light chain 3 beta/Epidermal growth factor receptor",
+          "target_type": "PROTEIN-PROTEIN INTERACTION",
+          "organism": "Homo sapiens"
+        },
+        {
+          "tid": 122613,
+          "chembl_id": "CHEMBL6066845",
+          "pref_name": "Glucose-induced degradation protein 4 homolog/Epidermal growth factor receptor",
+          "target_type": "PROTEIN-PROTEIN INTERACTION",
+          "organism": "Homo sapiens"
+        },
+        {
+          "tid": 123358,
+          "chembl_id": "CHEMBL6193792",
+          "pref_name": "E3 ubiquitin-protein ligase Mdm2/Epidermal growth factor receptor",
+          "target_type": "PROTEIN-PROTEIN INTERACTION",
+          "organism": "Homo sapiens"
+        },
+        {
+          "tid": 123394,
+          "chembl_id": "CHEMBL6193830",
+          "pref_name": "UBR/Epidermal growth factor receptor",
+          "target_type": "PROTEIN-PROTEIN INTERACTION",
+          "organism": "Homo sapiens"
+        },
+        {
+          "tid": 123401,
+          "chembl_id": "CHEMBL6193837",
+          "pref_name": "Protein zyg-11 homolog B/Protein zer-1 homolog/Epidermal growth factor receptor",
+          "target_type": "PROTEIN-PROTEIN INTERACTION",
+          "organism": "Homo sapiens"
+        },
+        {
+          "tid": 123405,
+          "chembl_id": "CHEMBL6193841",
+          "pref_name": "Protein cereblon/Epidermal growth factor receptor",
+          "target_type": "PROTEIN-PROTEIN INTERACTION",
+          "organism": "Mus musculus"
+        },
+        {
+          "tid": 124014,
+          "chembl_id": "CHEMBL6195769",
+          "pref_name": "E3 ubiquitin-protein ligase RNF149/Epidermal growth factor receptor",
+          "target_type": "PROTEIN-PROTEIN INTERACTION",
+          "organism": "Homo sapiens"
+        },
+        {
+          "tid": 9,
+          "chembl_id": "CHEMBL203",
+          "pref_name": "Epidermal growth factor receptor",
+          "target_type": "SINGLE PROTEIN",
+          "organism": "Homo sapiens"
+        }
+      ],
+      "chembl_targets_used": [
+        {
+          "tid": 9,
+          "chembl_id": "CHEMBL203",
+          "pref_name": "Epidermal growth factor receptor",
+          "target_type": "SINGLE PROTEIN",
+          "organism": "Homo sapiens"
+        }
+      ],
+      "all_assays": {
+        "strata": {
+          "author_ms": {
+            "documents": 110,
+            "documents_with_pmid": 110,
+            "compounds": 912,
+            "activities": 1820,
+            "ic50_exact": 583,
+            "ic50_any_relation": 793
+          },
+          "no_pmid": {
+            "documents": 134,
+            "documents_with_pmid": 0,
+            "compounds": 2490,
+            "activities": 8648,
+            "ic50_exact": 489,
+            "ic50_any_relation": 1478
+          },
+          "oa_journal": {
+            "documents": 48,
+            "documents_with_pmid": 48,
+            "compounds": 349,
+            "activities": 833,
+            "ic50_exact": 268,
+            "ic50_any_relation": 328
+          },
+          "patent": {
+            "documents": 109,
+            "documents_with_pmid": 0,
+            "compounds": 4211,
+            "activities": 21909,
+            "ic50_exact": 5507,
+            "ic50_any_relation": 8019
+          },
+          "unreachable": {
+            "documents": 1594,
+            "documents_with_pmid": 1594,
+            "compounds": 11820,
+            "activities": 25637,
+            "ic50_exact": 12869,
+            "ic50_any_relation": 15982
+          }
+        },
+        "standard_types": {
+          "unreachable": {
+            "IC50": 15982,
+            "Inhibition": 5479,
+            "Kd": 1434,
+            "Activity": 894,
+            "Ki": 602,
+            "Residual Activity": 316,
+            "EC50": 217,
+            "GI50": 193,
+            "Ratio IC50": 157,
+            "Ratio": 124,
+            "Kinact": 45,
+            "Residual activity": 36,
+            "FC": 30,
+            "RatioGI50": 21,
+            "TIME": 19,
+            "INH": 18,
+            "K": 9,
+            "FC50": 8,
+            "Activation": 7,
+            "GI": 6,
+            "IC90": 5,
+            "TDI": 5,
+            "DC50": 4,
+            "ED50": 4,
+            "Imax": 4,
+            "NI": 4,
+            "Selectivity": 3,
+            "Bmax": 2,
+            "log(ratio)": 2,
+            "Fold selectivity": 1,
+            "KS": 1,
+            "Km": 1,
+            "Selectivity ratio": 1,
+            "T1/2": 1,
+            "kmax": 1,
+            "kmax/KS": 1
+          },
+          "patent": {
+            "IC50": 8019,
+            "k_off": 6802,
+            "kon": 6802,
+            "EC50": 120,
+            "Kd": 78,
+            "Activity": 63,
+            "Inhibition": 22,
+            "Ratio IC50": 3
+          },
+          "no_pmid": {
+            "Inhibition": 3896,
+            "Ki": 1494,
+            "IC50": 1478,
+            "% Control": 1296,
+            "% of control": 255,
+            "Kd": 82,
+            "Potency": 37,
+            "% of inhibition": 27,
+            "Activity": 23,
+            "% Ctrl": 17,
+            "% binding": 12,
+            "% Residual activity with Skepinone-L": 11,
+            "EC50": 10,
+            "FC": 3,
+            "% residual kinase activity": 2,
+            "Effect": 2,
+            "INH": 2,
+            "activity": 1
+          },
+          "author_ms": {
+            "IC50": 793,
+            "Inhibition": 435,
+            "Kd": 294,
+            "Activity": 129,
+            "EC50": 82,
+            "Kinact": 33,
+            "Ki": 32,
+            "Ratio": 10,
+            "FC": 5,
+            "Ratio IC50": 5,
+            "Ratio EC50": 1,
+            "Selectivity ratio": 1
+          },
+          "oa_journal": {
+            "IC50": 328,
+            "Inhibition": 299,
+            "AC50": 86,
+            "Activity": 52,
+            "Ki": 44,
+            "Ratio IC50": 10,
+            "Ratio": 8,
+            "FC": 3,
+            "DC50": 1,
+            "K": 1,
+            "Kd": 1
+          }
+        },
+        "assay_types": {
+          "B": 18454,
+          "F": 745,
+          "A": 498,
+          "T": 22
+        }
+      },
+      "conf_ge_8": {
+        "strata": {
+          "author_ms": {
+            "documents": 110,
+            "documents_with_pmid": 110,
+            "compounds": 912,
+            "activities": 1820,
+            "ic50_exact": 583,
+            "ic50_any_relation": 793
+          },
+          "no_pmid": {
+            "documents": 134,
+            "documents_with_pmid": 0,
+            "compounds": 2490,
+            "activities": 8648,
+            "ic50_exact": 489,
+            "ic50_any_relation": 1478
+          },
+          "oa_journal": {
+            "documents": 48,
+            "documents_with_pmid": 48,
+            "compounds": 349,
+            "activities": 833,
+            "ic50_exact": 268,
+            "ic50_any_relation": 328
+          },
+          "patent": {
+            "documents": 109,
+            "documents_with_pmid": 0,
+            "compounds": 4211,
+            "activities": 21909,
+            "ic50_exact": 5507,
+            "ic50_any_relation": 8019
+          },
+          "unreachable": {
+            "documents": 1594,
+            "documents_with_pmid": 1594,
+            "compounds": 11820,
+            "activities": 25637,
+            "ic50_exact": 12869,
+            "ic50_any_relation": 15982
+          }
+        },
+        "standard_types": {
+          "unreachable": {
+            "IC50": 15982,
+            "Inhibition": 5479,
+            "Kd": 1434,
+            "Activity": 894,
+            "Ki": 602,
+            "Residual Activity": 316,
+            "EC50": 217,
+            "GI50": 193,
+            "Ratio IC50": 157,
+            "Ratio": 124,
+            "Kinact": 45,
+            "Residual activity": 36,
+            "FC": 30,
+            "RatioGI50": 21,
+            "TIME": 19,
+            "INH": 18,
+            "K": 9,
+            "FC50": 8,
+            "Activation": 7,
+            "GI": 6,
+            "IC90": 5,
+            "TDI": 5,
+            "DC50": 4,
+            "ED50": 4,
+            "Imax": 4,
+            "NI": 4,
+            "Selectivity": 3,
+            "Bmax": 2,
+            "log(ratio)": 2,
+            "Fold selectivity": 1,
+            "KS": 1,
+            "Km": 1,
+            "Selectivity ratio": 1,
+            "T1/2": 1,
+            "kmax": 1,
+            "kmax/KS": 1
+          },
+          "patent": {
+            "IC50": 8019,
+            "k_off": 6802,
+            "kon": 6802,
+            "EC50": 120,
+            "Kd": 78,
+            "Activity": 63,
+            "Inhibition": 22,
+            "Ratio IC50": 3
+          },
+          "no_pmid": {
+            "Inhibition": 3896,
+            "Ki": 1494,
+            "IC50": 1478,
+            "% Control": 1296,
+            "% of control": 255,
+            "Kd": 82,
+            "Potency": 37,
+            "% of inhibition": 27,
+            "Activity": 23,
+            "% Ctrl": 17,
+            "% binding": 12,
+            "% Residual activity with Skepinone-L": 11,
+            "EC50": 10,
+            "FC": 3,
+            "% residual kinase activity": 2,
+            "Effect": 2,
+            "INH": 2,
+            "activity": 1
+          },
+          "author_ms": {
+            "IC50": 793,
+            "Inhibition": 435,
+            "Kd": 294,
+            "Activity": 129,
+            "EC50": 82,
+            "Kinact": 33,
+            "Ki": 32,
+            "Ratio": 10,
+            "FC": 5,
+            "Ratio IC50": 5,
+            "Ratio EC50": 1,
+            "Selectivity ratio": 1
+          },
+          "oa_journal": {
+            "IC50": 328,
+            "Inhibition": 299,
+            "AC50": 86,
+            "Activity": 52,
+            "Ki": 44,
+            "Ratio IC50": 10,
+            "Ratio": 8,
+            "FC": 3,
+            "DC50": 1,
+            "K": 1,
+            "Kd": 1
+          }
+        },
+        "assay_types": {
+          "B": 18454,
+          "F": 745,
+          "A": 498,
+          "T": 22
+        }
+      }
+    },
+    "ca2": {
+      "uniprot": "P00918",
+      "gene": "CA2",
+      "role": "calibration",
+      "note": "Data-rich enzyme, homogeneous single readout.",
+      "chembl_targets_all": [
+        {
+          "tid": 104764,
+          "chembl_id": "CHEMBL2095180",
+          "pref_name": "Carbonic anhydrase",
+          "target_type": "PROTEIN FAMILY",
+          "organism": "Homo sapiens"
+        },
+        {
+          "tid": 121225,
+          "chembl_id": "CHEMBL5465206",
+          "pref_name": "Protein cereblon/Carbonic anhydrase 2",
+          "target_type": "PROTEIN-PROTEIN INTERACTION",
+          "organism": "Homo sapiens"
+        },
+        {
+          "tid": 104843,
+          "chembl_id": "CHEMBL2096906",
+          "pref_name": "Carbonic anhydrases; II & IX",
+          "target_type": "SELECTIVITY GROUP",
+          "organism": "Homo sapiens"
+        },
+        {
+          "tid": 15,
+          "chembl_id": "CHEMBL205",
+          "pref_name": "Carbonic anhydrase 2",
+          "target_type": "SINGLE PROTEIN",
+          "organism": "Homo sapiens"
+        }
+      ],
+      "chembl_targets_used": [
+        {
+          "tid": 15,
+          "chembl_id": "CHEMBL205",
+          "pref_name": "Carbonic anhydrase 2",
+          "target_type": "SINGLE PROTEIN",
+          "organism": "Homo sapiens"
+        }
+      ],
+      "all_assays": {
+        "strata": {
+          "author_ms": {
+            "documents": 16,
+            "documents_with_pmid": 16,
+            "compounds": 138,
+            "activities": 158,
+            "ic50_exact": 29,
+            "ic50_any_relation": 38
+          },
+          "no_pmid": {
+            "documents": 13,
+            "documents_with_pmid": 0,
+            "compounds": 987,
+            "activities": 1876,
+            "ic50_exact": 11,
+            "ic50_any_relation": 871
+          },
+          "oa_journal": {
+            "documents": 22,
+            "documents_with_pmid": 22,
+            "compounds": 388,
+            "activities": 406,
+            "ic50_exact": 9,
+            "ic50_any_relation": 21
+          },
+          "patent": {
+            "documents": 11,
+            "documents_with_pmid": 0,
+            "compounds": 160,
+            "activities": 764,
+            "ic50_exact": 167,
+            "ic50_any_relation": 243
+          },
+          "unreachable": {
+            "documents": 761,
+            "documents_with_pmid": 761,
+            "compounds": 10282,
+            "activities": 16487,
+            "ic50_exact": 1009,
+            "ic50_any_relation": 1108
+          }
+        },
+        "standard_types": {
+          "unreachable": {
+            "Ki": 12725,
+            "IC50": 1108,
+            "Kd": 846,
+            "KA": 435,
+            "Kinact": 365,
+            "Inhibition": 348,
+            "Ka": 154,
+            "Activity": 153,
+            "log(43000/Ki)": 65,
+            "logKi": 62,
+            "K": 29,
+            "Log K": 29,
+            "Kcat": 22,
+            "deltaG": 22,
+            "deltaH": 22,
+            "Selectivity": 21,
+            "Kis": 17,
+            "Ratio IC50": 17,
+            "Ratio Ki": 13,
+            "Kcat/Km": 10,
+            "deltaS": 10,
+            "Km": 6,
+            "Log Kd": 2,
+            "Ratio": 2,
+            "1/Km": 1,
+            "K cat": 1,
+            "ND": 1,
+            "pKa": 1
+          },
+          "no_pmid": {
+            "Ki": 883,
+            "IC50": 871,
+            "Kd": 99,
+            "Inhibition": 11,
+            "k_off": 6,
+            "k_on": 6
+          },
+          "oa_journal": {
+            "Ki": 381,
+            "IC50": 21,
+            "Activity": 4
+          },
+          "patent": {
+            "k_off": 248,
+            "kon": 248,
+            "IC50": 243,
+            "Ki": 25
+          },
+          "author_ms": {
+            "Ki": 101,
+            "IC50": 38,
+            "Inhibition": 17,
+            "Activity": 1,
+            "Delta Tm": 1
+          }
+        },
+        "assay_types": {
+          "B": 1136,
+          "F": 51,
+          "A": 38
+        }
+      },
+      "conf_ge_8": {
+        "strata": {
+          "author_ms": {
+            "documents": 16,
+            "documents_with_pmid": 16,
+            "compounds": 138,
+            "activities": 158,
+            "ic50_exact": 29,
+            "ic50_any_relation": 38
+          },
+          "no_pmid": {
+            "documents": 13,
+            "documents_with_pmid": 0,
+            "compounds": 987,
+            "activities": 1876,
+            "ic50_exact": 11,
+            "ic50_any_relation": 871
+          },
+          "oa_journal": {
+            "documents": 22,
+            "documents_with_pmid": 22,
+            "compounds": 388,
+            "activities": 406,
+            "ic50_exact": 9,
+            "ic50_any_relation": 21
+          },
+          "patent": {
+            "documents": 11,
+            "documents_with_pmid": 0,
+            "compounds": 160,
+            "activities": 764,
+            "ic50_exact": 167,
+            "ic50_any_relation": 243
+          },
+          "unreachable": {
+            "documents": 761,
+            "documents_with_pmid": 761,
+            "compounds": 10282,
+            "activities": 16487,
+            "ic50_exact": 1009,
+            "ic50_any_relation": 1108
+          }
+        },
+        "standard_types": {
+          "unreachable": {
+            "Ki": 12725,
+            "IC50": 1108,
+            "Kd": 846,
+            "KA": 435,
+            "Kinact": 365,
+            "Inhibition": 348,
+            "Ka": 154,
+            "Activity": 153,
+            "log(43000/Ki)": 65,
+            "logKi": 62,
+            "K": 29,
+            "Log K": 29,
+            "Kcat": 22,
+            "deltaG": 22,
+            "deltaH": 22,
+            "Selectivity": 21,
+            "Kis": 17,
+            "Ratio IC50": 17,
+            "Ratio Ki": 13,
+            "Kcat/Km": 10,
+            "deltaS": 10,
+            "Km": 6,
+            "Log Kd": 2,
+            "Ratio": 2,
+            "1/Km": 1,
+            "K cat": 1,
+            "ND": 1,
+            "pKa": 1
+          },
+          "no_pmid": {
+            "Ki": 883,
+            "IC50": 871,
+            "Kd": 99,
+            "Inhibition": 11,
+            "k_off": 6,
+            "k_on": 6
+          },
+          "oa_journal": {
+            "Ki": 381,
+            "IC50": 21,
+            "Activity": 4
+          },
+          "patent": {
+            "k_off": 248,
+            "kon": 248,
+            "IC50": 243,
+            "Ki": 25
+          },
+          "author_ms": {
+            "Ki": 101,
+            "IC50": 38,
+            "Inhibition": 17,
+            "Activity": 1,
+            "Delta Tm": 1
+          }
+        },
+        "assay_types": {
+          "B": 1136,
+          "F": 51,
+          "A": 38
+        }
+      }
+    },
+    "ache": {
+      "uniprot": "P22303",
+      "gene": "ACHE",
+      "role": "calibration",
+      "note": "Data-rich enzyme, homogeneous Ellman readout; third calibration target, reported but not one of the two headline calibrators.",
+      "chembl_targets_all": [
+        {
+          "tid": 104805,
+          "chembl_id": "CHEMBL2095233",
+          "pref_name": "Cholinesterases; ACHE & BCHE",
+          "target_type": "SELECTIVITY GROUP",
+          "organism": "Homo sapiens"
+        },
+        {
+          "tid": 93,
+          "chembl_id": "CHEMBL220",
+          "pref_name": "Acetylcholinesterase",
+          "target_type": "SINGLE PROTEIN",
+          "organism": "Homo sapiens"
+        }
+      ],
+      "chembl_targets_used": [
+        {
+          "tid": 93,
+          "chembl_id": "CHEMBL220",
+          "pref_name": "Acetylcholinesterase",
+          "target_type": "SINGLE PROTEIN",
+          "organism": "Homo sapiens"
+        }
+      ],
+      "all_assays": {
+        "strata": {
+          "author_ms": {
+            "documents": 37,
+            "documents_with_pmid": 37,
+            "compounds": 478,
+            "activities": 730,
+            "ic50_exact": 168,
+            "ic50_any_relation": 184
+          },
+          "no_pmid": {
+            "documents": 65,
+            "documents_with_pmid": 0,
+            "compounds": 1321,
+            "activities": 2280,
+            "ic50_exact": 348,
+            "ic50_any_relation": 1203
+          },
+          "oa_journal": {
+            "documents": 26,
+            "documents_with_pmid": 26,
+            "compounds": 1173,
+            "activities": 1524,
+            "ic50_exact": 116,
+            "ic50_any_relation": 170
+          },
+          "patent": {
+            "documents": 10,
+            "documents_with_pmid": 0,
+            "compounds": 119,
+            "activities": 218,
+            "ic50_exact": 107,
+            "ic50_any_relation": 111
+          },
+          "unreachable": {
+            "documents": 753,
+            "documents_with_pmid": 753,
+            "compounds": 8796,
+            "activities": 15380,
+            "ic50_exact": 7162,
+            "ic50_any_relation": 8411
+          }
+        },
+        "standard_types": {
+          "unreachable": {
+            "IC50": 8411,
+            "Inhibition": 2303,
+            "Activity": 1432,
+            "Ki": 902,
+            "K": 500,
+            "Kd": 280,
+            "Kr": 193,
+            "Ratio": 150,
+            "Ratio IC50": 102,
+            "kHOX": 83,
+            "logRA": 80,
+            "TIME": 70,
+            "Imax": 68,
+            "kOX": 67,
+            "logIC50": 60,
+            "%max": 59,
+            "EC50": 58,
+            "MIC": 57,
+            "Reactivation": 49,
+            "Rmax": 36,
+            "Ka": 33,
+            "kr": 28,
+            "EC30": 24,
+            "kn": 24,
+            "Kdiss": 22,
+            "1/kobsd-ka": 19,
+            "Km": 19,
+            "[EOP']infinity/[EOH]infinity": 19,
+            "k_obs": 19,
+            "Vmax": 17,
+            "pIC50": 17,
+            "KOX": 16,
+            "max activation": 15,
+            "Ks": 14,
+            "k-2": 14,
+            "k2": 14,
+            "FC": 9,
+            "T1/2": 8,
+            "alphaKi": 6,
+            "KHOX": 5,
+            "1/kmax": 4,
+            "KSV": 4,
+            "Kr/kmax": 4,
+            "Log IC50": 4,
+            "k eff": 4,
+            "k eff (rel)": 4,
+            "ka": 4,
+            "ka/kr": 4,
+            "kaKr/kr": 4,
+            "kb": 4,
+            "Flu intensity": 3,
+            "Kb": 3,
+            "Kd(app)": 3,
+            "Ratio Ki": 3,
+            "Vmax/Km": 3,
+            "deltaG": 3,
+            "Drug degradation": 2,
+            "INH": 2,
+            "IZ": 2,
+            "Kc": 2,
+            "Kinact": 2,
+            "Tm": 2,
+            "k3": 2,
+            "Fold IC50": 1,
+            "IC": 1,
+            "IC33": 1,
+            "Kic": 1,
+            "Stability": 1,
+            "t1/2": 1
+          },
+          "no_pmid": {
+            "IC50": 1203,
+            "Ki": 940,
+            "Inhibition": 100,
+            "% Ctrl": 8,
+            "% Inhibition of Control Values (Mean n=2)": 8,
+            "Relative Selectivity": 6,
+            "Selectivity": 6,
+            "% of inhibition": 2,
+            "% specific binding": 2,
+            "FC": 2,
+            "Ratio IC50": 1,
+            "XC50": 1,
+            "effect": 1
+          },
+          "oa_journal": {
+            "AC50": 1006,
+            "IC50": 170,
+            "K": 140,
+            "Activity": 89,
+            "Inhibition": 48,
+            "Kr": 32,
+            "Kd": 16,
+            "Ki": 15,
+            "Ratio": 6,
+            "Emax": 2
+          },
+          "author_ms": {
+            "Activity": 240,
+            "IC50": 184,
+            "Inhibition": 160,
+            "Ki": 108,
+            "Kinact": 34,
+            "pIC50": 2,
+            "EC50": 1,
+            "FC": 1
+          },
+          "patent": {
+            "IC50": 111,
+            "k_off": 49,
+            "kon": 49,
+            "Ki": 5,
+            "EC50": 4
+          }
+        },
+        "assay_types": {
+          "B": 7720,
+          "A": 132,
+          "T": 30,
+          "F": 19
+        }
+      },
+      "conf_ge_8": {
+        "strata": {
+          "author_ms": {
+            "documents": 37,
+            "documents_with_pmid": 37,
+            "compounds": 478,
+            "activities": 730,
+            "ic50_exact": 168,
+            "ic50_any_relation": 184
+          },
+          "no_pmid": {
+            "documents": 65,
+            "documents_with_pmid": 0,
+            "compounds": 1321,
+            "activities": 2280,
+            "ic50_exact": 348,
+            "ic50_any_relation": 1203
+          },
+          "oa_journal": {
+            "documents": 26,
+            "documents_with_pmid": 26,
+            "compounds": 1173,
+            "activities": 1524,
+            "ic50_exact": 116,
+            "ic50_any_relation": 170
+          },
+          "patent": {
+            "documents": 10,
+            "documents_with_pmid": 0,
+            "compounds": 119,
+            "activities": 218,
+            "ic50_exact": 107,
+            "ic50_any_relation": 111
+          },
+          "unreachable": {
+            "documents": 753,
+            "documents_with_pmid": 753,
+            "compounds": 8796,
+            "activities": 15380,
+            "ic50_exact": 7162,
+            "ic50_any_relation": 8411
+          }
+        },
+        "standard_types": {
+          "unreachable": {
+            "IC50": 8411,
+            "Inhibition": 2303,
+            "Activity": 1432,
+            "Ki": 902,
+            "K": 500,
+            "Kd": 280,
+            "Kr": 193,
+            "Ratio": 150,
+            "Ratio IC50": 102,
+            "kHOX": 83,
+            "logRA": 80,
+            "TIME": 70,
+            "Imax": 68,
+            "kOX": 67,
+            "logIC50": 60,
+            "%max": 59,
+            "EC50": 58,
+            "MIC": 57,
+            "Reactivation": 49,
+            "Rmax": 36,
+            "Ka": 33,
+            "kr": 28,
+            "EC30": 24,
+            "kn": 24,
+            "Kdiss": 22,
+            "1/kobsd-ka": 19,
+            "Km": 19,
+            "[EOP']infinity/[EOH]infinity": 19,
+            "k_obs": 19,
+            "Vmax": 17,
+            "pIC50": 17,
+            "KOX": 16,
+            "max activation": 15,
+            "Ks": 14,
+            "k-2": 14,
+            "k2": 14,
+            "FC": 9,
+            "T1/2": 8,
+            "alphaKi": 6,
+            "KHOX": 5,
+            "1/kmax": 4,
+            "KSV": 4,
+            "Kr/kmax": 4,
+            "Log IC50": 4,
+            "k eff": 4,
+            "k eff (rel)": 4,
+            "ka": 4,
+            "ka/kr": 4,
+            "kaKr/kr": 4,
+            "kb": 4,
+            "Flu intensity": 3,
+            "Kb": 3,
+            "Kd(app)": 3,
+            "Ratio Ki": 3,
+            "Vmax/Km": 3,
+            "deltaG": 3,
+            "Drug degradation": 2,
+            "INH": 2,
+            "IZ": 2,
+            "Kc": 2,
+            "Kinact": 2,
+            "Tm": 2,
+            "k3": 2,
+            "Fold IC50": 1,
+            "IC": 1,
+            "IC33": 1,
+            "Kic": 1,
+            "Stability": 1,
+            "t1/2": 1
+          },
+          "no_pmid": {
+            "IC50": 1203,
+            "Ki": 940,
+            "Inhibition": 100,
+            "% Ctrl": 8,
+            "% Inhibition of Control Values (Mean n=2)": 8,
+            "Relative Selectivity": 6,
+            "Selectivity": 6,
+            "% of inhibition": 2,
+            "% specific binding": 2,
+            "FC": 2,
+            "Ratio IC50": 1,
+            "XC50": 1,
+            "effect": 1
+          },
+          "oa_journal": {
+            "AC50": 1006,
+            "IC50": 170,
+            "K": 140,
+            "Activity": 89,
+            "Inhibition": 48,
+            "Kr": 32,
+            "Kd": 16,
+            "Ki": 15,
+            "Ratio": 6,
+            "Emax": 2
+          },
+          "author_ms": {
+            "Activity": 240,
+            "IC50": 184,
+            "Inhibition": 160,
+            "Ki": 108,
+            "Kinact": 34,
+            "pIC50": 2,
+            "EC50": 1,
+            "FC": 1
+          },
+          "patent": {
+            "IC50": 111,
+            "k_off": 49,
+            "kon": 49,
+            "Ki": 5,
+            "EC50": 4
+          }
+        },
+        "assay_types": {
+          "B": 7720,
+          "A": 132,
+          "T": 30,
+          "F": 19
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,897 @@
+{
+  "bindingdb_release": "202612",
+  "pmc_snapshot": "2026-12-30",
+  "targets": {
+    "hpse": {
+      "uniprot": "Q9Y251",
+      "gene": "HPSE",
+      "role": "candidate",
+      "all_sources": {
+        "strata": {
+          "author_ms": {
+            "documents": 3,
+            "compounds": 88,
+            "activities": 90,
+            "ic50_exact": 90,
+            "ic50_any_relation": 90
+          },
+          "patent": {
+            "documents": 1,
+            "compounds": 25,
+            "activities": 34,
+            "ic50_exact": 34,
+            "ic50_any_relation": 34
+          },
+          "unreachable": {
+            "documents": 26,
+            "compounds": 377,
+            "activities": 519,
+            "ic50_exact": 416,
+            "ic50_any_relation": 461
+          }
+        },
+        "activity_types": {
+          "unreachable": {
+            "IC50": 461,
+            "Kd": 34,
+            "Ki": 24
+          },
+          "author_ms": {
+            "IC50": 90
+          },
+          "patent": {
+            "IC50": 34
+          }
+        },
+        "data_sources": {
+          "ChEMBL": 609,
+          "US Patent": 34
+        }
+      },
+      "excluding_chembl_imports": {
+        "strata": {
+          "patent": {
+            "documents": 1,
+            "compounds": 25,
+            "activities": 34,
+            "ic50_exact": 34,
+            "ic50_any_relation": 34
+          }
+        },
+        "activity_types": {
+          "patent": {
+            "IC50": 34
+          }
+        },
+        "data_sources": {
+          "US Patent": 34
+        }
+      }
+    },
+    "cyp3a4": {
+      "uniprot": "P08684",
+      "gene": "CYP3A4",
+      "role": "candidate",
+      "all_sources": {
+        "strata": {
+          "author_ms": {
+            "documents": 98,
+            "compounds": 376,
+            "activities": 441,
+            "ic50_exact": 239,
+            "ic50_any_relation": 392
+          },
+          "no_pmid": {
+            "documents": 0,
+            "compounds": 1,
+            "activities": 1,
+            "ic50_exact": 0,
+            "ic50_any_relation": 1
+          },
+          "oa_journal": {
+            "documents": 76,
+            "compounds": 247,
+            "activities": 298,
+            "ic50_exact": 112,
+            "ic50_any_relation": 297
+          },
+          "patent": {
+            "documents": 110,
+            "compounds": 1473,
+            "activities": 1944,
+            "ic50_exact": 1059,
+            "ic50_any_relation": 1944
+          },
+          "unreachable": {
+            "documents": 1609,
+            "compounds": 6428,
+            "activities": 8135,
+            "ic50_exact": 4414,
+            "ic50_any_relation": 7925
+          }
+        },
+        "activity_types": {
+          "unreachable": {
+            "IC50": 7925,
+            "Ki": 179,
+            "EC50": 24,
+            "Kd": 7
+          },
+          "patent": {
+            "IC50": 1944
+          },
+          "author_ms": {
+            "IC50": 392,
+            "Ki": 31,
+            "Kd": 13,
+            "EC50": 5
+          },
+          "oa_journal": {
+            "IC50": 297,
+            "Ki": 1
+          },
+          "no_pmid": {
+            "IC50": 1
+          }
+        },
+        "data_sources": {
+          "ChEMBL": 8766,
+          "US Patent": 1944,
+          "Curated from the literature by BindingDB": 109
+        }
+      },
+      "excluding_chembl_imports": {
+        "strata": {
+          "oa_journal": {
+            "documents": 1,
+            "compounds": 2,
+            "activities": 2,
+            "ic50_exact": 2,
+            "ic50_any_relation": 2
+          },
+          "patent": {
+            "documents": 110,
+            "compounds": 1473,
+            "activities": 1944,
+            "ic50_exact": 1059,
+            "ic50_any_relation": 1944
+          },
+          "unreachable": {
+            "documents": 9,
+            "compounds": 100,
+            "activities": 107,
+            "ic50_exact": 64,
+            "ic50_any_relation": 70
+          }
+        },
+        "activity_types": {
+          "patent": {
+            "IC50": 1944
+          },
+          "unreachable": {
+            "IC50": 70,
+            "Ki": 30,
+            "Kd": 7
+          },
+          "oa_journal": {
+            "IC50": 2
+          }
+        },
+        "data_sources": {
+          "US Patent": 1944,
+          "Curated from the literature by BindingDB": 109
+        }
+      }
+    },
+    "cyp2d6": {
+      "uniprot": "P10635",
+      "gene": "CYP2D6",
+      "role": "candidate",
+      "all_sources": {
+        "strata": {
+          "author_ms": {
+            "documents": 84,
+            "compounds": 257,
+            "activities": 273,
+            "ic50_exact": 102,
+            "ic50_any_relation": 264
+          },
+          "oa_journal": {
+            "documents": 54,
+            "compounds": 143,
+            "activities": 147,
+            "ic50_exact": 44,
+            "ic50_any_relation": 145
+          },
+          "patent": {
+            "documents": 94,
+            "compounds": 729,
+            "activities": 879,
+            "ic50_exact": 401,
+            "ic50_any_relation": 879
+          },
+          "unreachable": {
+            "documents": 1398,
+            "compounds": 4895,
+            "activities": 5550,
+            "ic50_exact": 2512,
+            "ic50_any_relation": 5391
+          }
+        },
+        "activity_types": {
+          "unreachable": {
+            "IC50": 5391,
+            "Ki": 142,
+            "EC50": 17
+          },
+          "patent": {
+            "IC50": 879
+          },
+          "author_ms": {
+            "IC50": 264,
+            "Ki": 6,
+            "EC50": 3
+          },
+          "oa_journal": {
+            "IC50": 145,
+            "Ki": 2
+          }
+        },
+        "data_sources": {
+          "ChEMBL": 5956,
+          "US Patent": 879,
+          "Curated from the literature by BindingDB": 14
+        }
+      },
+      "excluding_chembl_imports": {
+        "strata": {
+          "oa_journal": {
+            "documents": 1,
+            "compounds": 2,
+            "activities": 2,
+            "ic50_exact": 2,
+            "ic50_any_relation": 2
+          },
+          "patent": {
+            "documents": 94,
+            "compounds": 729,
+            "activities": 879,
+            "ic50_exact": 401,
+            "ic50_any_relation": 879
+          },
+          "unreachable": {
+            "documents": 4,
+            "compounds": 12,
+            "activities": 12,
+            "ic50_exact": 12,
+            "ic50_any_relation": 12
+          }
+        },
+        "activity_types": {
+          "patent": {
+            "IC50": 879
+          },
+          "unreachable": {
+            "IC50": 12
+          },
+          "oa_journal": {
+            "IC50": 2
+          }
+        },
+        "data_sources": {
+          "US Patent": 879,
+          "Curated from the literature by BindingDB": 14
+        }
+      }
+    },
+    "cyp2c9": {
+      "uniprot": "P11712",
+      "gene": "CYP2C9",
+      "role": "candidate",
+      "all_sources": {
+        "strata": {
+          "author_ms": {
+            "documents": 84,
+            "compounds": 266,
+            "activities": 276,
+            "ic50_exact": 121,
+            "ic50_any_relation": 246
+          },
+          "oa_journal": {
+            "documents": 56,
+            "compounds": 151,
+            "activities": 159,
+            "ic50_exact": 88,
+            "ic50_any_relation": 159
+          },
+          "patent": {
+            "documents": 88,
+            "compounds": 694,
+            "activities": 798,
+            "ic50_exact": 331,
+            "ic50_any_relation": 798
+          },
+          "unreachable": {
+            "documents": 1345,
+            "compounds": 4221,
+            "activities": 4682,
+            "ic50_exact": 2279,
+            "ic50_any_relation": 4552
+          }
+        },
+        "activity_types": {
+          "unreachable": {
+            "IC50": 4552,
+            "Ki": 104,
+            "EC50": 26
+          },
+          "patent": {
+            "IC50": 798
+          },
+          "author_ms": {
+            "IC50": 246,
+            "Ki": 26,
+            "EC50": 4
+          },
+          "oa_journal": {
+            "IC50": 159
+          }
+        },
+        "data_sources": {
+          "ChEMBL": 5087,
+          "US Patent": 798,
+          "Curated from the literature by BindingDB": 30
+        }
+      },
+      "excluding_chembl_imports": {
+        "strata": {
+          "patent": {
+            "documents": 88,
+            "compounds": 694,
+            "activities": 798,
+            "ic50_exact": 331,
+            "ic50_any_relation": 798
+          },
+          "unreachable": {
+            "documents": 4,
+            "compounds": 30,
+            "activities": 30,
+            "ic50_exact": 20,
+            "ic50_any_relation": 30
+          }
+        },
+        "activity_types": {
+          "patent": {
+            "IC50": 798
+          },
+          "unreachable": {
+            "IC50": 30
+          }
+        },
+        "data_sources": {
+          "US Patent": 798,
+          "Curated from the literature by BindingDB": 30
+        }
+      }
+    },
+    "alk": {
+      "uniprot": "Q9UM73",
+      "gene": "ALK",
+      "role": "candidate",
+      "all_sources": {
+        "strata": {
+          "author_ms": {
+            "documents": 16,
+            "compounds": 106,
+            "activities": 156,
+            "ic50_exact": 124,
+            "ic50_any_relation": 130
+          },
+          "no_pmid": {
+            "documents": 0,
+            "compounds": 15,
+            "activities": 15,
+            "ic50_exact": 0,
+            "ic50_any_relation": 0
+          },
+          "oa_journal": {
+            "documents": 12,
+            "compounds": 35,
+            "activities": 62,
+            "ic50_exact": 53,
+            "ic50_any_relation": 60
+          },
+          "patent": {
+            "documents": 45,
+            "compounds": 1305,
+            "activities": 2146,
+            "ic50_exact": 1342,
+            "ic50_any_relation": 1656
+          },
+          "unreachable": {
+            "documents": 249,
+            "compounds": 1601,
+            "activities": 2890,
+            "ic50_exact": 2404,
+            "ic50_any_relation": 2663
+          }
+        },
+        "activity_types": {
+          "unreachable": {
+            "IC50": 2663,
+            "Kd": 130,
+            "Ki": 92,
+            "EC50": 5
+          },
+          "patent": {
+            "IC50": 1656,
+            "EC50": 358,
+            "Ki": 105,
+            "Kd": 27
+          },
+          "author_ms": {
+            "IC50": 130,
+            "EC50": 19,
+            "Kd": 6,
+            "Ki": 1
+          },
+          "oa_journal": {
+            "IC50": 60,
+            "Kd": 2
+          },
+          "no_pmid": {
+            "Kd": 15
+          }
+        },
+        "data_sources": {
+          "ChEMBL": 3078,
+          "US Patent": 2146,
+          "Curated from the literature by BindingDB": 29,
+          "PubChem": 15,
+          "PDSP Ki": 1
+        }
+      },
+      "excluding_chembl_imports": {
+        "strata": {
+          "no_pmid": {
+            "documents": 0,
+            "compounds": 15,
+            "activities": 15,
+            "ic50_exact": 0,
+            "ic50_any_relation": 0
+          },
+          "patent": {
+            "documents": 45,
+            "compounds": 1305,
+            "activities": 2146,
+            "ic50_exact": 1342,
+            "ic50_any_relation": 1656
+          },
+          "unreachable": {
+            "documents": 5,
+            "compounds": 12,
+            "activities": 30,
+            "ic50_exact": 28,
+            "ic50_any_relation": 29
+          }
+        },
+        "activity_types": {
+          "patent": {
+            "IC50": 1656,
+            "EC50": 358,
+            "Ki": 105,
+            "Kd": 27
+          },
+          "unreachable": {
+            "IC50": 29,
+            "Ki": 1
+          },
+          "no_pmid": {
+            "Kd": 15
+          }
+        },
+        "data_sources": {
+          "US Patent": 2146,
+          "Curated from the literature by BindingDB": 29,
+          "PubChem": 15,
+          "PDSP Ki": 1
+        }
+      }
+    },
+    "egfr": {
+      "uniprot": "P00533",
+      "gene": "EGFR",
+      "role": "calibration",
+      "all_sources": {
+        "strata": {
+          "author_ms": {
+            "documents": 52,
+            "compounds": 327,
+            "activities": 712,
+            "ic50_exact": 412,
+            "ic50_any_relation": 557
+          },
+          "no_pmid": {
+            "documents": 0,
+            "compounds": 244,
+            "activities": 425,
+            "ic50_exact": 189,
+            "ic50_any_relation": 257
+          },
+          "oa_journal": {
+            "documents": 28,
+            "compounds": 178,
+            "activities": 381,
+            "ic50_exact": 284,
+            "ic50_any_relation": 336
+          },
+          "patent": {
+            "documents": 157,
+            "compounds": 6732,
+            "activities": 15191,
+            "ic50_exact": 11820,
+            "ic50_any_relation": 14990
+          },
+          "unreachable": {
+            "documents": 1070,
+            "compounds": 8749,
+            "activities": 16058,
+            "ic50_exact": 11716,
+            "ic50_any_relation": 14014
+          }
+        },
+        "activity_types": {
+          "patent": {
+            "IC50": 14990,
+            "Kd": 108,
+            "EC50": 90,
+            "Ki": 3
+          },
+          "unreachable": {
+            "IC50": 14014,
+            "Kd": 1390,
+            "Ki": 501,
+            "EC50": 153
+          },
+          "author_ms": {
+            "IC50": 557,
+            "EC50": 82,
+            "Kd": 42,
+            "Ki": 31
+          },
+          "oa_journal": {
+            "IC50": 336,
+            "Ki": 44,
+            "Kd": 1
+          },
+          "no_pmid": {
+            "IC50": 257,
+            "Kd": 168
+          }
+        },
+        "data_sources": {
+          "ChEMBL": 16066,
+          "US Patent": 14840,
+          "Curated from the literature by BindingDB": 1342,
+          "WIPO": 351,
+          "PubChem": 168
+        }
+      },
+      "excluding_chembl_imports": {
+        "strata": {
+          "author_ms": {
+            "documents": 1,
+            "compounds": 14,
+            "activities": 15,
+            "ic50_exact": 8,
+            "ic50_any_relation": 15
+          },
+          "no_pmid": {
+            "documents": 0,
+            "compounds": 23,
+            "activities": 168,
+            "ic50_exact": 0,
+            "ic50_any_relation": 0
+          },
+          "patent": {
+            "documents": 157,
+            "compounds": 6732,
+            "activities": 15191,
+            "ic50_exact": 11820,
+            "ic50_any_relation": 14990
+          },
+          "unreachable": {
+            "documents": 65,
+            "compounds": 1187,
+            "activities": 1327,
+            "ic50_exact": 1071,
+            "ic50_any_relation": 1274
+          }
+        },
+        "activity_types": {
+          "patent": {
+            "IC50": 14990,
+            "Kd": 108,
+            "EC50": 90,
+            "Ki": 3
+          },
+          "unreachable": {
+            "IC50": 1274,
+            "Ki": 39,
+            "Kd": 14
+          },
+          "no_pmid": {
+            "Kd": 168
+          },
+          "author_ms": {
+            "IC50": 15
+          }
+        },
+        "data_sources": {
+          "US Patent": 14840,
+          "Curated from the literature by BindingDB": 1342,
+          "WIPO": 351,
+          "PubChem": 168
+        }
+      }
+    },
+    "ca2": {
+      "uniprot": "P00918",
+      "gene": "CA2",
+      "role": "calibration",
+      "all_sources": {
+        "strata": {
+          "author_ms": {
+            "documents": 13,
+            "compounds": 108,
+            "activities": 122,
+            "ic50_exact": 8,
+            "ic50_any_relation": 13
+          },
+          "no_pmid": {
+            "documents": 0,
+            "compounds": 92,
+            "activities": 97,
+            "ic50_exact": 0,
+            "ic50_any_relation": 0
+          },
+          "oa_journal": {
+            "documents": 22,
+            "compounds": 378,
+            "activities": 397,
+            "ic50_exact": 9,
+            "ic50_any_relation": 16
+          },
+          "patent": {
+            "documents": 17,
+            "compounds": 282,
+            "activities": 404,
+            "ic50_exact": 195,
+            "ic50_any_relation": 308
+          },
+          "unreachable": {
+            "documents": 738,
+            "compounds": 9467,
+            "activities": 14681,
+            "ic50_exact": 964,
+            "ic50_any_relation": 1039
+          }
+        },
+        "activity_types": {
+          "unreachable": {
+            "Ki": 12812,
+            "IC50": 1039,
+            "Kd": 828,
+            "EC50": 2
+          },
+          "oa_journal": {
+            "Ki": 381,
+            "IC50": 16
+          },
+          "patent": {
+            "IC50": 308,
+            "Kd": 71,
+            "Ki": 25
+          },
+          "author_ms": {
+            "Ki": 109,
+            "IC50": 13
+          },
+          "no_pmid": {
+            "Kd": 97
+          }
+        },
+        "data_sources": {
+          "ChEMBL": 14028,
+          "Curated from the literature by BindingDB": 1269,
+          "US Patent": 404
+        }
+      },
+      "excluding_chembl_imports": {
+        "strata": {
+          "author_ms": {
+            "documents": 1,
+            "compounds": 5,
+            "activities": 10,
+            "ic50_exact": 0,
+            "ic50_any_relation": 0
+          },
+          "patent": {
+            "documents": 17,
+            "compounds": 282,
+            "activities": 404,
+            "ic50_exact": 195,
+            "ic50_any_relation": 308
+          },
+          "unreachable": {
+            "documents": 85,
+            "compounds": 870,
+            "activities": 1259,
+            "ic50_exact": 300,
+            "ic50_any_relation": 314
+          }
+        },
+        "activity_types": {
+          "unreachable": {
+            "Ki": 867,
+            "IC50": 314,
+            "Kd": 76,
+            "EC50": 2
+          },
+          "patent": {
+            "IC50": 308,
+            "Kd": 71,
+            "Ki": 25
+          },
+          "author_ms": {
+            "Ki": 10
+          }
+        },
+        "data_sources": {
+          "Curated from the literature by BindingDB": 1269,
+          "US Patent": 404
+        }
+      }
+    },
+    "ache": {
+      "uniprot": "P22303",
+      "gene": "ACHE",
+      "role": "calibration",
+      "all_sources": {
+        "strata": {
+          "author_ms": {
+            "documents": 21,
+            "compounds": 177,
+            "activities": 239,
+            "ic50_exact": 168,
+            "ic50_any_relation": 183
+          },
+          "no_pmid": {
+            "documents": 0,
+            "compounds": 308,
+            "activities": 329,
+            "ic50_exact": 255,
+            "ic50_any_relation": 262
+          },
+          "oa_journal": {
+            "documents": 21,
+            "compounds": 132,
+            "activities": 165,
+            "ic50_exact": 104,
+            "ic50_any_relation": 137
+          },
+          "patent": {
+            "documents": 9,
+            "compounds": 111,
+            "activities": 117,
+            "ic50_exact": 106,
+            "ic50_any_relation": 108
+          },
+          "unreachable": {
+            "documents": 629,
+            "compounds": 6728,
+            "activities": 8915,
+            "ic50_exact": 7028,
+            "ic50_any_relation": 7802
+          }
+        },
+        "activity_types": {
+          "unreachable": {
+            "IC50": 7802,
+            "Ki": 820,
+            "Kd": 241,
+            "EC50": 52
+          },
+          "no_pmid": {
+            "IC50": 262,
+            "Ki": 67
+          },
+          "author_ms": {
+            "IC50": 183,
+            "Ki": 55,
+            "EC50": 1
+          },
+          "oa_journal": {
+            "IC50": 137,
+            "Kd": 16,
+            "Ki": 12
+          },
+          "patent": {
+            "IC50": 108,
+            "Ki": 5,
+            "EC50": 4
+          }
+        },
+        "data_sources": {
+          "ChEMBL": 8809,
+          "Curated from the literature by BindingDB": 839,
+          "US Patent": 117
+        }
+      },
+      "excluding_chembl_imports": {
+        "strata": {
+          "author_ms": {
+            "documents": 1,
+            "compounds": 1,
+            "activities": 1,
+            "ic50_exact": 1,
+            "ic50_any_relation": 1
+          },
+          "no_pmid": {
+            "documents": 0,
+            "compounds": 29,
+            "activities": 29,
+            "ic50_exact": 27,
+            "ic50_any_relation": 29
+          },
+          "oa_journal": {
+            "documents": 1,
+            "compounds": 4,
+            "activities": 4,
+            "ic50_exact": 0,
+            "ic50_any_relation": 0
+          },
+          "patent": {
+            "documents": 9,
+            "compounds": 111,
+            "activities": 117,
+            "ic50_exact": 106,
+            "ic50_any_relation": 108
+          },
+          "unreachable": {
+            "documents": 41,
+            "compounds": 678,
+            "activities": 805,
+            "ic50_exact": 558,
+            "ic50_any_relation": 571
+          }
+        },
+        "activity_types": {
+          "unreachable": {
+            "IC50": 571,
+            "Ki": 226,
+            "Kd": 8
+          },
+          "patent": {
+            "IC50": 108,
+            "Ki": 5,
+            "EC50": 4
+          },
+          "no_pmid": {
+            "IC50": 29
+          },
+          "oa_journal": {
+            "Ki": 4
+          },
+          "author_ms": {
+            "IC50": 1
+          }
+        },
+        "data_sources": {
+          "Curated from the literature by BindingDB": 839,
+          "US Patent": 117
+        }
+      }
+    }
+  }
+}
