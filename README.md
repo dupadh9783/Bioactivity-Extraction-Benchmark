@@ -268,6 +268,7 @@ What would make the study viable, for anyone picking it up:
 python -m venv .venv && .venv/bin/pip install -r requirements.txt
 bash scripts/p0_00_fetch_chembl.sh     # ~5.8 GB, SHA256-verified, resumable
 bash scripts/p0_00_chembl_unpack.sh
+bash scripts/p0_00_fetch_sources.sh    # BindingDB + PMC index inputs
 .venv/bin/python scripts/p0_01_build_pmc_index.py
 .venv/bin/python scripts/p0_02_extract_bindingdb.py
 .venv/bin/python scripts/p0_03_chembl_overlap.py
@@ -285,6 +286,16 @@ Pinned sources: **ChEMBL 37** (prepared 2026-05-01, SHA256
 `33c20374…c290d281`), **BindingDB 202612** (files dated 2026-12-10), **PMC
 snapshot 2026-12-30** (S3 inventory `2026-12-30T01-00Z`). Seed 20261230
 throughout.
+
+**One caveat on exact reproduction.** ChEMBL and BindingDB are versioned
+releases, so every figure derived from them reproduces exactly. PMC is not: its
+S3 inventory reports are retained upstream for only 30 days, so the pinned
+`2026-12-30T01-00Z` snapshot became unfetchable around 2027-01-29. The fetch
+script resolves the snapshot from the bucket's own manifest rather than
+hardcoding part keys, and falls back to the newest available while saying so, so
+a later run reproduces the *method* exactly and the PMC article counts
+approximately — the bucket only grows. Nothing in the two findings that closed
+the project (§6, §7) depends on the PMC counts.
 
 The ChEMBL totals in `results/phase0/phase0_table.md` were cross-checked against
 the ChEMBL web API — an independent code path over the same release —
