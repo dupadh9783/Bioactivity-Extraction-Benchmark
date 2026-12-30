@@ -529,6 +529,36 @@ from a clean checkout is what exposed it.
 
 ---
 
+### D0.26 — Why the Type I error range changed twice in one day
+
+The over-rejection range for the percentile bootstrap (README, "The planned
+bootstrap rejects too often"; D0.19) had three values on 2026-12-30:
+
+| Range | Source | Status |
+|---|---|---|
+| 7–12% | Original table, pasted into `p0_08` as a string | Withdrawn: the code that produced it is lost |
+| 6–13% | Reconstruction: 47 ALK documents against 25 to 153 EGFR documents, 2,500 experiments per cell | Rejected before it was committed |
+| 6–9% | The design in D0.24, 10,000 experiments per cell | Current |
+
+**Why the reconstruction was rejected.** Its design was judged by how closely it
+matched the old table. That is fitting to an artifact: a good match would not
+show that the design answers the question, only that it resembles a table nobody
+can explain.
+
+**Why the ranges differ.** They are not three estimates of one quantity. The
+reconstruction included ICC 0.50 and arms as small as 25 EGFR documents, where
+over-rejection is strongest, and its smaller simulations add noise that widens a
+minimum-to-maximum range. The current range covers only the sample sizes and
+non-zero ICCs in the power tables. The original table had the same ICC rows and
+document-count columns as the reconstruction, but the rest of its design is
+unknown.
+
+**What did not change.** The test over-rejects under all three, and no power or
+detectable-gap figure moved, because the size-calibrated test does not read this
+table (D0.24).
+
+---
+
 ## Open judgements — closed unresolved
 
 These were reserved for the project's author and were to be put with
