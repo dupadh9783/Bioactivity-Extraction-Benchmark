@@ -189,13 +189,18 @@ published target (EGFR) against a less published one (ALK) and look for a gap.
 The constraint is the ALK arm, which cannot be grown past 68 documents. Even
 using every available document in both arms:
 
+**Power to detect a 5 pp gap** (0.80 is the conventional target):
+
 | Configuration | ICC 0.05 | ICC 0.10 | ICC 0.20 | ICC 0.30 |
 |---|---:|---:|---:|---:|
-| **Power at a 5 pp gap** | | | | |
 | ALK 47 / EGFR 50 (as designed) | 0.37 | 0.23 | 0.16 | 0.11 |
 | ALK 68 / EGFR 153 | 0.60 | 0.36 | 0.21 | 0.14 |
 | ALK 113 / EGFR 153 (everything) | 0.73 | 0.50 | 0.32 | 0.20 |
-| **Smallest gap detectable at 80% power** | | | | |
+
+**Smallest gap actually detectable at 80% power:**
+
+| Configuration | ICC 0.05 | ICC 0.10 | ICC 0.20 | ICC 0.30 |
+|---|---:|---:|---:|---:|
 | ALK 47 / EGFR 50 (as designed) | 9 pp | 13 pp | 16 pp | >16 pp |
 | ALK 68 / EGFR 153 | 7 pp | 9 pp | 13 pp | 16 pp |
 | ALK 113 / EGFR 153 (everything) | 7 pp | 9 pp | 11 pp | 13 pp |
@@ -290,7 +295,7 @@ throughout.
 **One caveat on exact reproduction.** ChEMBL and BindingDB are versioned
 releases, so every figure derived from them reproduces exactly. PMC is not: its
 S3 inventory reports are retained upstream for only 30 days, so the pinned
-`2026-12-30T01-00Z` snapshot became unfetchable around 2027-01-29. The fetch
+`2026-12-30T01-00Z` snapshot becomes unfetchable around 2027-01-29. The fetch
 script resolves the snapshot from the bucket's own manifest rather than
 hardcoding part keys, and falls back to the newest available while saying so, so
 a later run reproduces the *method* exactly and the PMC article counts

@@ -8,7 +8,7 @@
 #
 #   PMC's S3 inventory reports are retained upstream for 30 days. The snapshot
 #   this project pinned (2026-12-30T01-00Z, see src/bxb/config.py) therefore
-#   stopped being fetchable around 2027-01-29. This script does not hardcode
+#   stops being fetchable around 2027-01-29. This script does not hardcode
 #   that snapshot's part keys; it reads whichever inventory is current from the
 #   bucket's own manifest. A run today reproduces the method exactly and the PMC
 #   counts approximately - the bucket grows, so expect slightly more articles
